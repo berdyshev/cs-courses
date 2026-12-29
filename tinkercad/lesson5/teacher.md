@@ -41,7 +41,3 @@ title: "Урок 5. Отвір та Групування. Чашка"
 3. Union Group.
 4. (50 − 44) / 2 = 3 мм.
 5. Чашка буде без дна.
-
-## Що перевірено
-
-https://www.itechguides.com/how-to-cut-something-in-tinkercad/ ; https://all3dp.com/4/tinkercad-updates-change-export-behavior-adds-group-tools/ . Union Group вирізає Hole, Bundle Group ні: перевірено наживо 29.12.2026. Числа чашки 40/35/50/45/5 мм з роздруківки (арифметика перевірена). Мінімальну товщину стінки для друку не перевіряли.

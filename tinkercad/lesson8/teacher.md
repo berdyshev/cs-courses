@@ -36,7 +36,3 @@ title: "Урок 8. Інструмент Sketch"
 3. Перетворює контур на 3D-фігуру; без цього фігури на Workplane немає.
 4. Лінія для прямих кутів, гладка крива для округлих форм.
 5. 3 мм.
-
-## Що перевірено
-
-Інструменти редактора (Create line, Create Bézier curve, Create smooth curve, Clear), Finish sketch, властивості Extrude (Height, Quality, Top Scale, Base Scale, Twist, Edit sketch): перевірено наживо 29.12.2026. Closed outline → Finish Sketch: https://all3dp.com . Урок 8 (листочок) складено за відео: Classroom містить лише відео. Окремої фігури Scribble в довідці не перевіряли.

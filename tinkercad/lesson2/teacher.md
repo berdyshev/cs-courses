@@ -42,7 +42,3 @@ title: "Урок 2. Ознайомлення з редактором Tinkercad"
 5. Усього 5 фігур (оригінал, перша копія й три від Ctrl + D); остання стоїть на 40 мм від першої.
 6. Тоді поле до країв з обох боків однакове, по 5 мм (центр виступу в 5 мм від краю, діаметр 4 мм).
 7. Hide Selected (Ctrl + H) ховає, Show all (Ctrl + Shift + H) повертає.
-
-## Що перевірено
-
-Align, Union Group, Ungroup, Duplicate and repeat, Copy: назви й поведінка перевірені в живому Tinkercad 29.12.2026 (підказка Align: «Click handles to align shapes front, middle, back»; виділення рамкою й Shift + клац дають «Shapes(2)»). Підказки Hide Selected (Ctrl + H) і Show all (Ctrl + Shift + H) бачили наживо; Alt + перетягування як копіювання з офіційної шпаргалки Tinkercad (не перевірено наживо). Група: https://libguides.uthscsa.edu/3Dmodeling/grouping. Числа цеглинки (40 × 20 × 10, виступи 4 мм, крок 10 мм) з роздруківки; арифметика об'єму перевірена. Справжній Лего 4 × 2 (31,8 × 15,8 × 9,6 мм, крок 8 мм, виступ 4,8 мм і ≈ 1,7 мм): https://brickfact.com/blog/guidebooks/lego-brick-dimensions (довідник колекціонерів, не фірмовий).

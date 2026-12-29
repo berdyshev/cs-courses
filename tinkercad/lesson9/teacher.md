@@ -42,7 +42,3 @@ title: "Урок 9. Інструмент Revolve Sketch. Шаховий піша
 3. Кутова дає гострий кут, гладка плавну лінію: кут для країв, гладка для заокруглень.
 4. Книжка не має круглого перерізу, обертанням її не отримати.
 5. 18 мм.
-
-## Що перевірено
-
-Editor Revolve (Pen P / Edit A; Select and move V, Add & remove points 4, Change to corner 1, Change to smooth 2, Break handles 3; Sweep, Sides, Quality; Finish sketch): перевірено наживо 29.12.2026. Означення тіла обертання: https://lexique.netmath.ca ; Revolve: https://all3dp.com . Остаточна модель пішака на чистому аркуші не відтворена.

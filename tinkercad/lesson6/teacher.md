@@ -42,7 +42,3 @@ title: "Урок 6. Робота з текстом"
 3. Лише спільна частина, бо Intersect відкидає решту.
 4. Літери стають вигнутими, як стінка, а плоский текст торкався б лише в одному місці.
 5. (50 − 15) / 2 = 17,5 мм.
-
-## Що перевірено
-
-Text (Text, Font з Multilanguage, Height, Bevel, Segments), Group type (Bundle, Union, Intersect): перевірено наживо 29.12.2026. Intersect Group (Ctrl + I): перевірено наявність, повний цикл «напис на чашці» не пройдено на чистому аркуші. Відео https://youtu.be/WBoTTZkhtbA та https://youtu.be/X_mI1xhvtuQ з Classroom.
