@@ -113,6 +113,11 @@
   .prose p.img.blocks { float: left; clear: left; width: 40%; margin: 2pt 14pt 6pt 0; }
   .prose p.img.crop { overflow: hidden; }
   .prose p.img.crop img { width: calc(100% / var(--keep)); height: auto; max-width: none; max-height: none; margin: 0; }
+  /* знімки з іменем w-*: на всю ширину роздруківки (часова шкала, широкі вікна) */
+  .prose p.img:has(img[src*="/w-"]), .prose p.img:has(img[src*="/w-"]) + p.cap { float: none; clear: both; width: 100%; margin: 4pt 0 6pt; }
+  .prose p.img img[src*="/w-"] { max-height: 58mm; }
+  .prose p.img img[src*="/w-am-"], .prose p.img img[src*="/w-or-transition"], .prose p.img img[src*="/w-or-trim"] { max-height: 42mm; }
+  .prose p.img img:is([src*="/w-am-pause"], [src*="/w-am-fade"]) { max-height: 34mm; }
   .prose p.cap { font-size: 9pt; font-style: italic; color: #333; text-align: center; margin-top: 2pt; }
 
   /* кінцівка уроку: «Самостійно» + рамка переходять разом */
@@ -134,6 +139,19 @@
   .prose.theory p.img + p.cap { break-before: avoid; }
   .prose.theory p.img + p.cap { margin: 1pt 0 7pt; }
   .prose.theory p.img img { display: block; margin: 0 auto; max-width: 100%; max-height: 105mm; border: .6pt solid #999; }
+  /* курс «Аудіо й відео»: висота малюнків підібрана, щоб не лишати порожніх сторінок */
+  .prose.theory p.img img:is([src*="/am-effects."]) { max-height: 100mm; }
+  .prose.theory p.img img:is([src*="/or-export."]) { max-height: 84mm; }
+  .prose.theory p.img img:is([src*="/am-result."]) { max-height: 76mm; }
+  .prose.theory p.img img:is([src*="/am-window."]) { max-height: 75mm; }
+  .prose.theory p.img img:is([src*="/or-subtitles."]) { max-height: 72mm; }
+  .prose.theory p.img img:is([src*="/shots."], [src*="/or-transition."]) { max-height: 70mm; }
+  .prose.theory p.img img:is([src*="/wave."]) { max-height: 64mm; }
+  .prose.theory p.img img:is([src*="/am-select."], [src*="/or-pip."]) { max-height: 52mm; }
+  .prose.theory p.img img:is([src*="/captions."], [src*="/sampling."], [src*="/fade."]) { max-height: 50mm; }
+  .prose.theory p.img img:is([src*="/bitrate."]) { max-height: 46mm; }
+  .prose.theory p.img img:is([src*="/thirds."], [src*="/or-quality."]) { max-height: 44mm; }
+  .prose.theory p.img img:is([src*="/or-volume."]) { max-height: 35mm; }
 }
 
 /* значки інтерфейсу в таблицях (Tinkercad): маленькі, у рядок з текстом */

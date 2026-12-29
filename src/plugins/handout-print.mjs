@@ -30,6 +30,8 @@ export default function handoutPrint() {
     }
     out.forEach((n, i) => {
       if (!el(n, 'p')) return;
+      // на сторінці може бути кілька завдань: рамка «У кінці уроку…» потрібна кожному
+      if (text(n).startsWith('У кінці уроку')) addClass(n, 'finish');
       const k = kids(n);
       if (k.length === 1 && el(k[0], 'strong')) addClass(n, 'sub');
       else if (k.length === 1 && el(k[0], 'img')) {
@@ -43,7 +45,6 @@ export default function handoutPrint() {
     });
     const last = out.filter((n) => !isWs(n)).at(-1);
     if (last && el(last, 'p') && text(last).startsWith('У кінці уроку')) {
-      addClass(last, 'finish');
       // останній розділ («Самостійно» як ## або жирний рядок) — короткий: тримаємо його з рамкою разом
       let head = -1;
       out.forEach((n, i) => { if (el(n, 'h2') || (el(n, 'p') && n.properties?.className?.includes('sub'))) head = i; });
