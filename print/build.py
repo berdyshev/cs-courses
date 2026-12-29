@@ -47,6 +47,10 @@ body = re.sub(r'<p class="img"><img [^>]*src="([^"]+)"[^>]*></p>', ui_img, body)
 body = re.sub(r'(<p class="img[^"]*">.*?</p>\s*)<p><em>(.*?)</em></p>', r'\1<p class="cap">\2</p>', body, flags=re.S)
 # 5. остання фраза «У кінці уроку…»
 body = re.sub(r'<p>(У кінці уроку[^<]*(?:<[^>]+>[^<]*)*)</p>\s*$', r'<p class="finish">\1</p>', body.strip(), flags=re.S)
+# кінцевий блок («Самостійно» + фраза «У кінці уроку…») не розриваємо: на нову сторінку йде цілим
+i = body.rfind('<p class="sub">'); j = body.rfind('<h2')
+if i > j and 'class="finish"' in body[i:]:
+    body = body[:i] + '<div class="tail">' + body[i:] + '</div>'
 html = f'<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>{title}</title><link rel="stylesheet" href="print.css"></head><body><h1>{title}</h1>\n{body}</body></html>'
 # відносні шляхи до малюнків -> абсолютні
 html = re.sub(r'src="([^"]+)"', lambda m: 'src="%s"' % ((src.parent / m.group(1)).resolve().as_uri() if not m.group(1).startswith(("http","file")) else m.group(1)), html)

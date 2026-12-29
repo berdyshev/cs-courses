@@ -2,7 +2,7 @@
 @import url('fonts.css');
 @page { size: A4; margin: 9mm 11mm 9mm 11mm; }
 * { box-sizing: border-box; }
-html { font-family: 'PT Sans', 'Liberation Sans', sans-serif; font-size: 10.3pt; line-height: 1.33; color: #000; }
+html { font-family: 'PT Sans', 'Liberation Sans', sans-serif; font-size: 10.5pt; line-height: 1.38; color: #000; }
 body { margin: 0; }
 
 :root { --accent: #1f5a8c; --tint: #e6eff8; }
@@ -17,7 +17,7 @@ pre code { background: none; border: 0; padding: 0; }
 ul { margin: 0 0 4pt; padding: 0 9pt 0 24pt; }
 ul { margin: 0 0 6pt; padding-left: 16pt; display: flow-root; }
 ol { margin: 0 0 4pt; padding-left: 20pt; display: flow-root; }
-li { margin-bottom: 2.4pt; padding-left: 2pt; }
+li { margin-bottom: 3pt; padding-left: 2pt; }
 ol > li::marker { font-weight: 700; color: var(--accent); }
 li > p { margin-bottom: 2pt; }
 li > ol, li > ul { margin: 2pt 0 0; }
@@ -42,10 +42,11 @@ p.img.ui img { width: auto; max-width: 100%; max-height: 70mm; }
 img { max-width: 100%; max-height: 80mm; border: 0.6pt solid #777; }
 figcaption, p.cap { font-size: 9pt; font-style: italic; color: #333; text-align: center; margin-top: 2pt; }
 /* кінцівка уроку */
-p.finish { clear: both; margin-top: 7pt; padding: 4pt 9pt; border: 1.2pt solid var(--accent); background: var(--tint); font-weight: 700; break-inside: avoid; }
+p.finish { clear: both; margin-top: 10pt; padding: 5pt 9pt; border: 1.2pt solid var(--accent); background: var(--tint); font-weight: 700; break-inside: avoid; }
 kbd { font: 9pt 'PT Mono', monospace; border: 0.6pt solid #666; border-bottom-width: 1.4pt; border-radius: 2pt; padding: 0 3pt; background: #fff; }
 /* екран (Classroom / браузер) */
 @media screen {
   body { max-width: 195mm; margin: 0 auto; padding: 8mm 10mm; }
 }
 p.pb { break-before: page; }
+div.tail { break-inside: avoid; clear: both; }
