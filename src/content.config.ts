@@ -25,7 +25,7 @@ const tinkercad = defineCollection({
   loader: glob({ pattern: 'tinkercad/lesson*/**.md', base: '.' }),
   schema: z.object({
     lesson: z.number(),
-    type: z.enum(['handout', 'teacher']),
+    type: z.enum(['handout', 'theory', 'teacher']),
     title: z.string(),
   }),
 });

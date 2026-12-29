@@ -114,4 +114,11 @@
   .prose div.tail { break-inside: avoid; clear: both; }
 
   .prose .page-break, .page-break { break-before: page; }
+
+  /* теорія для Classroom: схеми на всю ширину, без обтікання */
+  .prose.theory p.img, .prose.theory p.img + p.cap { float: none; clear: both; width: auto; }
+  .prose.theory p.img { margin: 4pt 0 2pt; }
+  .prose.theory p.img + p.cap { margin: 1pt 0 6pt; }
+  .prose.theory p.img img { max-height: 52mm; border: 0; }
+  .prose.theory p.img img[src*="cup-section"] { max-height: 72mm; }
 }

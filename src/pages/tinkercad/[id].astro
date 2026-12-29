@@ -15,9 +15,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const allEntries = await getCollection('tinkercad');
 
 const handoutEntry = allEntries.find(e => e.data.lesson === lessonNum && e.data.type === 'handout');
+const theoryEntry = allEntries.find(e => e.data.lesson === lessonNum && e.data.type === 'theory');
 const teacherEntry = allEntries.find(e => e.data.lesson === lessonNum && e.data.type === 'teacher');
 
 const { Content: HandoutContent } = handoutEntry ? await render(handoutEntry) : { Content: null };
+const { Content: TheoryContent } = theoryEntry ? await render(theoryEntry) : { Content: null };
 const { Content: TeacherContent } = teacherEntry ? await render(teacherEntry) : { Content: null };
 
 const lessonEntries = allEntries
@@ -79,6 +81,15 @@ const shortTitle = `Урок ${lessonNum}`;
               >
                 Урок
               </button>
+              {theoryEntry && (
+                <button
+                  id="tab-theory-btn"
+                  onclick="switchTab('theory')"
+                  class="tab-btn px-5 py-2.5 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300"
+                >
+                  Теорія
+                </button>
+              )}
               <button
                 id="tab-teacher-btn"
                 onclick="switchTab('teacher')"
@@ -94,6 +105,12 @@ const shortTitle = `Урок ${lessonNum}`;
           {HandoutContent ? <HandoutContent /> : <p>Матеріал відсутній</p>}
         </div>
 
+        {TheoryContent && (
+          <div id="tab-theory" class="prose theory max-w-none hidden">
+            <TheoryContent />
+          </div>
+        )}
+
         <div id="tab-teacher" class="prose max-w-none hidden">
           {TeacherContent ? <TeacherContent /> : <p>Матеріал відсутній</p>}
         </div>
@@ -104,34 +121,16 @@ const shortTitle = `Урок ${lessonNum}`;
 
 <script is:inline>
   function switchTab(tab) {
-    const handoutBtn = document.getElementById('tab-handout-btn');
-    const teacherBtn = document.getElementById('tab-teacher-btn');
-    const handoutContent = document.getElementById('tab-handout');
-    const teacherContent = document.getElementById('tab-teacher');
-
     const activeClass = ['border-orange-600', 'text-orange-600'];
     const inactiveClass = ['border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300'];
-
-    if (tab === 'handout') {
-      handoutContent?.classList.remove('hidden');
-      handoutContent?.classList.add('print-active');
-      teacherContent?.classList.add('hidden');
-      teacherContent?.classList.remove('print-active');
-      activeClass.forEach(c => handoutBtn?.classList.add(c));
-      inactiveClass.forEach(c => handoutBtn?.classList.remove(c));
-      inactiveClass.forEach(c => teacherBtn?.classList.add(c));
-      activeClass.forEach(c => teacherBtn?.classList.remove(c));
-    } else {
-      handoutContent?.classList.add('hidden');
-      handoutContent?.classList.remove('print-active');
-      teacherContent?.classList.remove('hidden');
-      teacherContent?.classList.add('print-active');
-      activeClass.forEach(c => teacherBtn?.classList.add(c));
-      inactiveClass.forEach(c => teacherBtn?.classList.remove(c));
-      inactiveClass.forEach(c => handoutBtn?.classList.add(c));
-      activeClass.forEach(c => handoutBtn?.classList.remove(c));
-    }
+    ['handout', 'theory', 'teacher'].forEach(name => {
+      const btn = document.getElementById('tab-' + name + '-btn');
+      const content = document.getElementById('tab-' + name);
+      const on = name === tab;
+      content?.classList.toggle('hidden', !on);
+      content?.classList.toggle('print-active', on);
+      activeClass.forEach(c => btn?.classList.toggle(c, on));
+      inactiveClass.forEach(c => btn?.classList.toggle(c, !on));
+    });
   }
-
-  window.switchTab = switchTab;
 </script>
