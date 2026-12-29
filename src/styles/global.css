@@ -116,11 +116,12 @@
 
   .prose .page-break, .page-break { break-before: page; }
 
-  /* теорія для Classroom: схеми на всю ширину, без обтікання */
-  .prose.theory p.img, .prose.theory p.img + p.cap { float: none; clear: both; width: auto; }
-  .prose.theory p.img { margin: 4pt 0 2pt; }
-  .prose.theory p.img + p.cap { margin: 1pt 0 6pt; }
-  .prose.theory p.img { text-align: center; }
-  .prose.theory p.img img { display: block; margin: 0 auto; max-height: 52mm; border: 0; }
-  .prose.theory p.img img[src*="cup-section"] { max-height: 72mm; }
+  /* теорія для Classroom: легші заголовки, схеми й знімки великі, на всю ширину, без обтікання */
+  .prose.theory h2 { font-size: 11.5pt; margin: 11pt 0 4pt; padding-bottom: 1pt; border-bottom: .75pt solid var(--accent); letter-spacing: .04em; }
+  .prose.theory h3 { font-size: 10.5pt; margin: 8pt 0 2pt; color: var(--accent); text-transform: none; border: 0; }
+  .prose.theory h4 { font-size: 10.5pt; margin: 6pt 0 2pt; font-style: italic; }
+  .prose.theory p.img, .prose.theory p.img + p.cap { float: none; clear: both; width: auto; text-align: center; }
+  .prose.theory p.img { margin: 5pt 0 2pt; }
+  .prose.theory p.img + p.cap { margin: 1pt 0 7pt; }
+  .prose.theory p.img img { display: block; margin: 0 auto; max-width: 100%; max-height: 105mm; border: .6pt solid #999; }
 }

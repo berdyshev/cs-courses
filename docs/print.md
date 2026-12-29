@@ -10,3 +10,5 @@
 - Ліміт: урок ≤ 2 сторінки A4. У макет під окремі уроки не підлаштовуємо.
 - Теорія для Classroom: файл `tinkercad/lessonN/theory.md` (front-matter `type: theory`) стає вкладкою «Теорія»; друкується тими самими стилями, схеми на всю ширину без обтікання. PDF: `node scripts/print-pdf.mjs out tinkercad/5:theory`. Заголовок вкладки «Теорія» береться з title у theory.md.
 - Якщо змінили плагін `handout-print.mjs`: перед збіркою `rm -rf node_modules/.astro .astro dist` (Astro кешує відрендерений markdown).
+- Малюнки: `<курс>/img/x.png` у md (`![](../img/x.png)`) сайт віддає як є за адресою `{base}/img/<курс>/x.png` (src/plugins/course-images.mjs: remark + інтеграція для dev і збірки). Без стиснення Astro, працює з base=/cs-courses. Новий курс із малюнками додати в COURSES у плагіні.
+- Заголовки теорії: `##` легший (11,5 pt, лінія 0,75 pt), `###` — підзаголовок без лінії, `####` — курсив. У роздатці `##` великий (12 pt, лінія 2 pt).
