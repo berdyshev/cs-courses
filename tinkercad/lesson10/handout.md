@@ -16,6 +16,8 @@ title: "Завдання. Анімація в Codeblocks"
 
 Створи з блоків модель змійки й збережи її як GIF-анімацію.
 
+![](../img/ready-snake.png)
+
 1. Натисни **Create** і вибери **Codeblocks**. Відкриється редактор блоків.
 
 ![](../img/live-codeblocks.png)
