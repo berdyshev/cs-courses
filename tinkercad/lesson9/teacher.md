@@ -45,6 +45,6 @@ Revolve: all3dp.com/6/tinkercad-continues-to-evolve-adds-a-new-revolve-sketch-fu
 
 ## Теорія до уроку: відповіді й джерела
 
-Відповіді: 1. Вази, кеглі, шахові фігури, чашки. 2. Пряма, навколо якої обертається профіль. 3. Лише одну сторону (половину). 4. Change to smooth і Change to corner. 5. 18 мм.
+Відповіді: 1. Профіль малюється один раз, форма виходить гладкою, без швів. 2. Другу половину створює обертання навколо осі. 3. Кутова дає гострий кут, гладка плавну лінію: кут для країв, гладка для заокруглень. 4. Книжка не має круглого перерізу, обертанням її не отримати. 5. 18 мм.
 
 Джерела й перевірка: Editor Revolve (Pen P / Edit A; Select and move V, Add & remove points 4, Change to corner 1, Change to smooth 2, Break handles 3; Sweep, Sides, Quality; Finish sketch): перевірено наживо 29.12.2026. Означення тіла обертання: https://lexique.netmath.ca ; Revolve: https://all3dp.com . Остаточна модель пішака на чистому аркуші не відтворена.
