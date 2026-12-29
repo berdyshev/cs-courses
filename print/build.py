@@ -8,8 +8,7 @@ name = src.parent.name + "-" + src.stem
 body = subprocess.check_output(["pandoc", "-f", "markdown", "-t", "html", "--wrap=none", str(src)], text=True)
 title = re.search(r'^title:\s*"?(.*?)"?\s*$', src.read_text(), re.M).group(1)
 body = re.sub(r'src="([^"]+)"', lambda m: 'src="%s"' % (src.parent / m.group(1)).resolve(), body)
-# 1. "Варто знати" -> рамка
-body = re.sub(r'(<h2[^>]*>Варто знати</h2>.*?)(?=<h2)', r'<div class="know">\1</div>', body, count=1, flags=re.S)
+# 1. «Варто знати» — звичайний розділ, як і «Завдання» (без рамки)
 # 2. абзац лише з <strong> -> підзаголовок
 body = re.sub(r'<p>(<strong>[^<]+</strong>)</p>', r'<p class="sub">\1</p>', body)
 # 2b. текст + малюнок в одному абзаці -> розділити
