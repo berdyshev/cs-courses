@@ -148,4 +148,4 @@
 /* portrait готові моделі (стілець, чашка з написом): не на всю ширину */
 .prose img[src*="/ready-chair.png"], .prose img[src*="/ready-mug-text.png"] { max-width: 55%; }
 
-.prose img[src*="/shapes-tray.png"] { max-width: 28%; }
+.prose img[src*="/shapes-tray.png"] { max-width: 62%; }
