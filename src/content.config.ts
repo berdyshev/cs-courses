@@ -21,4 +21,16 @@ const smartTech = defineCollection({
   }),
 });
 
-export const collections = { pygameZero, smartTech };
+const tinkercad = defineCollection({
+  loader: glob({ pattern: 'tinkercad/urok*.md', base: '.' }),
+  schema: z.object({
+    lesson: z.number(),
+    title: z.string(),
+    grade: z.string(),
+    duration: z.string(),
+    goal: z.string(),
+    status: z.enum(['готово', 'план']).default('план'),
+  }),
+});
+
+export const collections = { pygameZero, smartTech, tinkercad };
