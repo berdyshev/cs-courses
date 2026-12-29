@@ -18,7 +18,7 @@ body = re.sub(r'<p>(<img [^>]*>)\s*</p>', r'<p class="img">\1</p>', body)
 body = re.sub(r'(<p class="img">.*?</p>\s*)<p><em>(.*?)</em></p>', r'\1<p class="cap">\2</p>', body, flags=re.S)
 # 5. остання фраза «У кінці уроку…»
 body = re.sub(r'<p>(У кінці уроку[^<]*(?:<[^>]+>[^<]*)*)</p>\s*$', r'<p class="finish">\1</p>', body.strip(), flags=re.S)
-html = f'<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>{title}</title><link rel="stylesheet" href="print.css"><style>@page{{@bottom-left{{content:"Інформатика · {title}"}}}}</style></head><body><h1>{title}</h1>\n{body}</body></html>'
+html = f'<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>{title}</title><link rel="stylesheet" href="print.css"></head><body><h1>{title}</h1>\n{body}</body></html>'
 # відносні шляхи до малюнків -> абсолютні
 html = re.sub(r'src="([^"]+)"', lambda m: 'src="%s"' % ((src.parent / m.group(1)).resolve().as_uri() if not m.group(1).startswith(("http","file")) else m.group(1)), html)
 page = out / (name + ".html"); page.write_text(html)
