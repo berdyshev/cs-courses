@@ -7,7 +7,7 @@ title: "Урок 10. Анімація в Codeblocks"
 ## Текст для Classroom
 
 ```
-Сьогодні завершимо тему програмуванням у Tinkercad Codeblocks: створимо анімацію змійки з блоків.
+Сьогодні завершимо тему програмуванням у Tinkercad Codeblocks: створимо анімацію гусені з блоків.
 
 Спершу прочитайте прикріплений теоретичний матеріал і перегляньте відео: https://youtu.be/XihD6b316lc.
 
@@ -18,7 +18,7 @@ title: "Урок 10. Анімація в Codeblocks"
 
 Зображення результату:
 
-![змійка](../img/ready-snake.png)
+![гусінь](../img/ready-caterpillar.png)
 
 Здає учень: GIF-файл (у Codeblocks: **Share** ⇒ **Image or video** ⇒ **Animated GIF**).
 
