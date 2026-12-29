@@ -7,6 +7,7 @@ here = pathlib.Path(__file__).resolve().parent
 name = src.parent.name + "-" + src.stem
 body = subprocess.check_output(["pandoc", "-f", "markdown", "-t", "html", "--wrap=none", str(src)], text=True)
 title = re.search(r'^title:\s*"?(.*?)"?\s*$', src.read_text(), re.M).group(1)
+body = re.sub(r'src="([^"]+)"', lambda m: 'src="%s"' % (src.parent / m.group(1)).resolve(), body)
 # 1. "Варто знати" -> рамка
 body = re.sub(r'(<h2[^>]*>Варто знати</h2>.*?)(?=<h2)', r'<div class="know">\1</div>', body, count=1, flags=re.S)
 # 2. абзац лише з <strong> -> підзаголовок
@@ -23,8 +24,23 @@ body = re.sub(r'<p>((?:(?!</p>).)*?<img (?:(?!</p>).)*?)</p>', split_p, body, fl
 # 3. абзац з одним малюнком
 body = re.sub(r'<p>(<img [^>]*>)</p>', r'<p class="img">\1</p>', body)
 body = re.sub(r'<p>(<img [^>]*>)\s*</p>', r'<p class="img">\1</p>', body)
+# 3b. скріншоти інтерфейсу: потрібні великі й читабельні.
+# Обрізаємо до потрібної частини; "half" = обтікання, але ширше за звичайні (46%); "ui" = на всю ширину
+CROP = {"live-codeblocks": (0, 0, .62, 1), "u9-p24_30": (0, 0, .43, 1), "u9-p25_31": (0, 0, .545, 1)}
+HALF = ("u8-editor", "live-codeblocks")
+WIDE = ("live-editor",)
+LEFT = ("u9-p24_30", "u9-p25_31")
+from PIL import Image
+def ui_img(m):
+    path = m.group(1); stem = pathlib.Path(path).stem
+    if stem in CROP:
+        im = Image.open(path); w, h = im.size; x0, y0, x1, y1 = CROP[stem]
+        new = out / (stem + "-crop.png"); im.crop((int(x0*w), int(y0*h), int(x1*w), int(y1*h))).save(new); path = str(new)
+    cls = "img half" if stem in HALF else "img wide" if stem in WIDE else "img left" if stem in LEFT else "img"
+    return f'<p class="{cls}"><img src="{path}"></p>'
+body = re.sub(r'<p class="img"><img [^>]*src="([^"]+)"[^>]*></p>', ui_img, body)
 # 4. підпис під малюнком: <p><em>…</em></p> одразу після p.img
-body = re.sub(r'(<p class="img">.*?</p>\s*)<p><em>(.*?)</em></p>', r'\1<p class="cap">\2</p>', body, flags=re.S)
+body = re.sub(r'(<p class="img[^"]*">.*?</p>\s*)<p><em>(.*?)</em></p>', r'\1<p class="cap">\2</p>', body, flags=re.S)
 # 5. остання фраза «У кінці уроку…»
 body = re.sub(r'<p>(У кінці уроку[^<]*(?:<[^>]+>[^<]*)*)</p>\s*$', r'<p class="finish">\1</p>', body.strip(), flags=re.S)
 html = f'<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>{title}</title><link rel="stylesheet" href="print.css"></head><body><h1>{title}</h1>\n{body}</body></html>'
