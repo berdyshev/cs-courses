@@ -13,7 +13,7 @@ const stem = (src = '') => (src.split('/').pop() || '').replace(/\..*$/, '');
 // Скріншоти: ширина (частка рядка), обрізання справа (частка зображення, що лишається)
 const CROP = { 'live-codeblocks': 0.62, 'u9-p24_30': 0.43, 'u9-p25_31': 0.545 };
 const HALF = ['u8-editor', 'live-codeblocks'];
-const WIDE = ['live-editor', 'zarplaty-ready', 'rozmiry-ready', 'pivot-sum', 'credit-ready', 'brake-calc', 'cond-ready', 'filter-ready', 'scale-cut', 'co2-380'];
+const WIDE = ['live-editor', 'zarplaty-ready', 'rozmiry-ready', 'pivot-sum', 'credit-ready', 'brake-calc', 'cond-ready', 'filter-ready', 'scale-cut'];
 // data-analysis: широкі таблиці з діаграмами — на всю ширину, без обтікання
 const FULL = ['charts1-ready', 'charts2-ready', 'deposit-ready', 'brake-ready', 'trend-ready', 'klimat-ready', 'pivot-dates', 'box-ready', 'fence-ready', 'infographic'];
 const BLOCKS = ['u9-p24_30', 'u9-p25_31'];
