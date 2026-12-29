@@ -22,3 +22,7 @@ title: "Урок 9. Інструмент Revolve Sketch. Шаховий піша
 ## Джерела матеріалу уроку
 
 - Кроки й малюнки: цей Google-документ. Автора слід уточнити.
+
+## Джерела термінів
+
+Revolve: all3dp.com/6/tinkercad-continues-to-evolve-adds-a-new-revolve-sketch-function; тіло обертання: lexique.netmath.ca/en/solid-of-revolution.

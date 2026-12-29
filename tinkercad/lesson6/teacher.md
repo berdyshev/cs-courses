@@ -22,3 +22,7 @@ title: "Урок 6. Робота з текстом"
 ## Джерела матеріалу уроку
 
 - Кроки й малюнок: цей Google-документ.
+
+## Джерела термінів
+
+Text і Intersect: перевірено в живому Tinkercad (Font: Multilanguage, Group type: Intersect).
