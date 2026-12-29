@@ -1,7 +1,7 @@
 ---
 lesson: 8
 type: handout
-title: "Урок 8. Інструмент Sketch"
+title: "Завдання. Інструмент Sketch"
 ---
 
 ## Варто знати

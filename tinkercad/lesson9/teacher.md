@@ -26,3 +26,9 @@ title: "Урок 9. Інструмент Revolve Sketch. Шаховий піша
 ## Джерела термінів
 
 Revolve: all3dp.com/6/tinkercad-continues-to-evolve-adds-a-new-revolve-sketch-function; тіло обертання: lexique.netmath.ca/en/solid-of-revolution.
+
+## Заготовка завдання для Classroom
+
+Прикріпіть роздруківку як PDF. Формулювання (підручник: тільки в уроці 1; окремої теорії поки немає):
+
+«Виконай практичне завдання з прикріпленої роздруківки (PDF). Відео: https://youtu.be/9GRQo2PsSos»

@@ -26,3 +26,9 @@ title: "Урок 6. Робота з текстом"
 ## Джерела термінів
 
 Text і Intersect: перевірено в живому Tinkercad (Font: Multilanguage, Group type: Intersect).
+
+## Заготовка завдання для Classroom
+
+Прикріпіть роздруківку як PDF. Формулювання (підручник: тільки в уроці 1; окремої теорії поки немає):
+
+«Виконай практичне завдання з прикріпленої роздруківки (PDF). Відео: https://youtu.be/WBoTTZkhtbA, https://youtu.be/X_mI1xhvtuQ»
