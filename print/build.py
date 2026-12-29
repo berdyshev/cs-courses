@@ -11,6 +11,15 @@ title = re.search(r'^title:\s*"?(.*?)"?\s*$', src.read_text(), re.M).group(1)
 body = re.sub(r'(<h2[^>]*>Варто знати</h2>.*?)(?=<h2)', r'<div class="know">\1</div>', body, count=1, flags=re.S)
 # 2. абзац лише з <strong> -> підзаголовок
 body = re.sub(r'<p>(<strong>[^<]+</strong>)</p>', r'<p class="sub">\1</p>', body)
+# 2b. текст + малюнок в одному абзаці -> розділити
+def split_p(m):
+    parts = re.split(r'(<img [^>]*>)', m.group(1)); out = []
+    for x in parts:
+        x = x.strip()
+        if not x: continue
+        out.append(f'<p>{x}</p>' if not x.startswith('<img') else f'<p>{x}</p>')
+    return "".join(out)
+body = re.sub(r'<p>((?:(?!</p>).)*?<img (?:(?!</p>).)*?)</p>', split_p, body, flags=re.S)
 # 3. абзац з одним малюнком
 body = re.sub(r'<p>(<img [^>]*>)</p>', r'<p class="img">\1</p>', body)
 body = re.sub(r'<p>(<img [^>]*>)\s*</p>', r'<p class="img">\1</p>', body)
