@@ -111,6 +111,7 @@
   .prose p.img.half, .prose p.img.half + p.cap { width: 29%; }
   .prose p.img.wide, .prose p.img.wide + p.cap { width: 40%; }
   .prose p.img.blocks { float: left; clear: left; width: 40%; margin: 2pt 14pt 6pt 0; }
+  .prose p.img.full, .prose p.img.full + p.cap { float: none; clear: both; width: 74%; margin: 4pt auto 6pt; }
   .prose p.img.crop { overflow: hidden; }
   .prose p.img.crop img { width: calc(100% / var(--keep)); height: auto; max-width: none; max-height: none; margin: 0; }
   .prose p.cap { font-size: 9pt; font-style: italic; color: #333; text-align: center; margin-top: 2pt; }

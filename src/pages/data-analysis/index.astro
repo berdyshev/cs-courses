@@ -1,0 +1,35 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const entries = await getCollection('dataAnalysis');
+const lessonEntries = entries
+  .filter(e => e.data.type === 'handout')
+  .sort((a, b) => a.data.lesson - b.data.lesson);
+// Теми, які є лише в плані на 2 години на тиждень
+const twoHoursOnly = [9, 10];
+---
+<Layout pageTitle="Аналіз та візуалізація даних">
+  <div class="max-w-2xl mx-auto px-6 py-12">
+    <a href={`${base}/`} class="text-sm text-gray-400 hover:text-gray-600 mb-6 inline-block no-print">← Всі курси</a>
+    <h1 class="text-2xl font-bold text-gray-900 mb-2">Аналіз та візуалізація даних</h1>
+    <p class="text-gray-500 text-sm mb-8">10 клас · {lessonEntries.length} тем</p>
+
+    <ul class="space-y-2">
+      {lessonEntries.map(entry => (
+        <li>
+          <a
+            href={`${base}/data-analysis/${entry.data.lesson}`}
+            class="flex items-center gap-3 p-4 bg-white rounded-lg border border-gray-200 hover:border-violet-400 hover:shadow-sm transition-all"
+          >
+            <span class="text-xs font-mono text-gray-400 w-6">{String(entry.data.lesson).padStart(2, '0')}</span>
+            <span class="text-gray-800 font-medium">{entry.data.title.replace(/^Завдання\.\s*/, '')}</span>
+            {twoHoursOnly.includes(entry.data.lesson) && <span class="ml-auto text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">для 2 год</span>}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Layout>

@@ -30,4 +30,13 @@ const tinkercad = defineCollection({
   }),
 });
 
-export const collections = { pygameZero, smartTech, tinkercad };
+const dataAnalysis = defineCollection({
+  loader: glob({ pattern: 'data-analysis/lesson*/**.md', base: '.' }),
+  schema: z.object({
+    lesson: z.number(),
+    type: z.enum(['handout', 'handout2', 'theory', 'teacher']),
+    title: z.string(),
+  }),
+});
+
+export const collections = { pygameZero, smartTech, tinkercad, dataAnalysis };
