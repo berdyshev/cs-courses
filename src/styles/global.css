@@ -158,3 +158,6 @@
   .prose:not(.theory) p.img img[src*="/img/databases/"] { max-height: 80mm; }
   .prose.theory p.img img[src*="/img/databases/"] { max-height: 88mm; }
 }
+
+/* теорія 8: контур і стрічка листка */
+.prose.theory p.img img[src*="/live-leaf-"], .prose.theory p.img img[src*="/ready-leaf.png"] { max-width: 70%; }
