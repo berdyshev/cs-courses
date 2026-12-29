@@ -130,6 +130,8 @@
   .prose.theory h4 { font-size: 10.5pt; margin: 6pt 0 2pt; font-style: italic; }
   .prose.theory p.img, .prose.theory p.img + p.cap { float: none; clear: both; width: auto; text-align: center; }
   .prose.theory p.img { margin: 5pt 0 2pt; }
+  .prose.theory p.img { break-after: avoid; }
+  .prose.theory p.img + p.cap { break-before: avoid; }
   .prose.theory p.img + p.cap { margin: 1pt 0 7pt; }
   .prose.theory p.img img { display: block; margin: 0 auto; max-width: 100%; max-height: 105mm; border: .6pt solid #999; }
 }
