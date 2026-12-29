@@ -6,3 +6,5 @@
 
 Стиль: `print.css`. Шрифти PT Sans / PT Mono (SIL OFL, кирилиця): `fonts/`.
 Вимоги: pandoc, Node + playwright (Chromium), poppler (`pdftoppm`), Pillow.
+
+Розрив сторінки перед підзаголовком: `--break-before "Ріжки"` (урок 10).

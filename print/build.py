@@ -21,6 +21,10 @@ def split_p(m):
         out.append(f'<p>{x}</p>' if not x.startswith('<img') else f'<p>{x}</p>')
     return "".join(out)
 body = re.sub(r'<p>((?:(?!</p>).)*?<img (?:(?!</p>).)*?)</p>', split_p, body, flags=re.S)
+# розрив сторінки перед підзаголовком: --break-before "Ріжки"
+for i, a in enumerate(sys.argv):
+    if a == "--break-before":
+        body = body.replace(f'<p class="sub"><strong>{sys.argv[i+1]}</strong></p>', f'<p class="sub pb"><strong>{sys.argv[i+1]}</strong></p>')
 # 3. абзац з одним малюнком
 body = re.sub(r'<p>(<img [^>]*>)</p>', r'<p class="img">\1</p>', body)
 body = re.sub(r'<p>(<img [^>]*>)\s*</p>', r'<p class="img">\1</p>', body)
@@ -29,14 +33,15 @@ body = re.sub(r'<p>(<img [^>]*>)\s*</p>', r'<p class="img">\1</p>', body)
 CROP = {"live-codeblocks": (0, 0, .62, 1), "u9-p24_30": (0, 0, .43, 1), "u9-p25_31": (0, 0, .545, 1)}
 HALF = ("u8-editor", "live-codeblocks")
 WIDE = ("live-editor",)
-LEFT = ("u9-p24_30", "u9-p25_31")
+LEFT = ()
+BLOCKS = ("u9-p24_30", "u9-p25_31")
 from PIL import Image
 def ui_img(m):
     path = m.group(1); stem = pathlib.Path(path).stem
     if stem in CROP:
         im = Image.open(path); w, h = im.size; x0, y0, x1, y1 = CROP[stem]
         new = out / (stem + "-crop.png"); im.crop((int(x0*w), int(y0*h), int(x1*w), int(y1*h))).save(new); path = str(new)
-    cls = "img half" if stem in HALF else "img wide" if stem in WIDE else "img left" if stem in LEFT else "img"
+    cls = "img blocks" if stem in BLOCKS else "img half" if stem in HALF else "img wide" if stem in WIDE else "img left" if stem in LEFT else "img"
     return f'<p class="{cls}"><img src="{path}"></p>'
 body = re.sub(r'<p class="img"><img [^>]*src="([^"]+)"[^>]*></p>', ui_img, body)
 # 4. підпис під малюнком: <p><em>…</em></p> одразу після p.img
