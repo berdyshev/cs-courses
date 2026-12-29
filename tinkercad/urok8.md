@@ -14,6 +14,8 @@ status: "готово"
 
 ## Завдання
 
+Відео: «11 - Tinkercad урок 3D - Інструмент Revolve sketch.» (9 хв): https://www.youtube.com/watch?v=9GRQo2PsSos. Створи модель шахового пішака за інструкцією.
+
 ![](img/u8-editor.png)
 
 *Інтерфейс редактора Revolve Sketch: 1 — вісь обертання; 2 — Select and move; 3 — Add & remove points; 4 — Change to corner; 5 — Change to smooth; 6 — Break handles.*
@@ -31,3 +33,5 @@ status: "готово"
 У кінці уроку покажи вчителю білого й чорного пішака.
 
 *Джерело: Google-документ «Revolve Sketch. Пішак» (Диск вчителя). Автора оригіналу слід уточнити. Зображення — з цього документа.*
+
+*Завдання «Інструмент Revolve Sketch. Створення шахового пішака» з Classroom (курс «9-А Інформатика»).*
