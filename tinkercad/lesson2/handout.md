@@ -1,7 +1,7 @@
 ---
 lesson: 2
 type: handout
-title: "Урок 2. Ознайомлення з редактором Tinkercad"
+title: "Завдання. Ознайомлення з редактором Tinkercad"
 ---
 
 ## Варто знати
