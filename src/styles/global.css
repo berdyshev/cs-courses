@@ -131,5 +131,11 @@
 @media print { .prose td img { height: 6.5mm; max-height: none; border: 0; margin: 0 auto; } }
 
 /* власні схеми в теорії (малюнки scheme-*.png) вужчі за знімки екрана */
-.prose.theory p.img img[src*="/scheme-"] { max-width: 60%; }
-@media print { .prose.theory p.img img[src*="/scheme-"] { max-width: 60%; } }
+.prose.theory p.img img[src*="/scheme-"] { max-width: 52%; }
+@media print { .prose.theory p.img img[src*="/scheme-"] { max-width: 52%; } }
+
+/* теорія 2: знімки Align і цеглинки вужчі, щоб не лишати порожніх місць */
+.prose.theory p.img img[src*="/align.png"], .prose.theory p.img img[src*="/ready-lego.png"] { max-width: 62%; }
+
+/* знімок вікна Tinkercad: трохи нижчий, щоб лишався на одній сторінці з поясненням */
+.prose.theory p.img img[src*="/interface.png"] { max-height: 82mm; }
