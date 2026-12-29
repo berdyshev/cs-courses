@@ -69,7 +69,7 @@ const shortTitle = `Урок ${lessonNum}`;
           </button>
         </div>
 
-        <h1 class="text-2xl font-bold text-gray-900 mb-6">{handoutEntry?.data.title ?? shortTitle}</h1>
+        <h1 id="page-title" class="text-2xl font-bold text-gray-900 mb-6" data-handout={handoutEntry?.data.title ?? shortTitle} data-theory={theoryEntry?.data.title ?? ""}>{handoutEntry?.data.title ?? shortTitle}</h1>
 
         <div class="no-print mb-6">
           <div class="border-b border-gray-200">
@@ -123,6 +123,8 @@ const shortTitle = `Урок ${lessonNum}`;
   function switchTab(tab) {
     const activeClass = ['border-orange-600', 'text-orange-600'];
     const inactiveClass = ['border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300'];
+    const h1 = document.getElementById('page-title');
+    if (h1) h1.textContent = (tab === 'theory' && h1.dataset.theory) ? h1.dataset.theory : h1.dataset.handout;
     ['handout', 'theory', 'teacher'].forEach(name => {
       const btn = document.getElementById('tab-' + name + '-btn');
       const content = document.getElementById('tab-' + name);
