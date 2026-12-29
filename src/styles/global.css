@@ -96,14 +96,15 @@
   }
 
   /* малюнки обтікаються текстом справа */
-  .prose img { max-width: 100%; max-height: 80mm; height: auto; margin: 0; border: .6pt solid #777; }
+  /* width/height:auto — щоб атрибути width/height від Astro не спотворювали пропорцій при обмеженні висоти */
+  .prose img { width: auto; height: auto; max-width: 100%; max-height: 80mm; margin: 0 auto; border: .6pt solid #777; }
   .prose p.img { float: right; clear: right; width: 30%; margin: 2pt 0 6pt 12pt; text-align: center; break-inside: avoid; }
   .prose p.img + p.cap { float: right; clear: right; width: 30%; margin: -4pt 0 6pt 12pt; }
   .prose p.img.half, .prose p.img.half + p.cap { width: 29%; }
   .prose p.img.wide, .prose p.img.wide + p.cap { width: 40%; }
   .prose p.img.blocks { float: left; clear: left; width: 40%; margin: 2pt 14pt 6pt 0; }
   .prose p.img.crop { overflow: hidden; }
-  .prose p.img.crop img { width: calc(100% / var(--keep)); max-width: none; max-height: none; }
+  .prose p.img.crop img { width: calc(100% / var(--keep)); height: auto; max-width: none; max-height: none; margin: 0; }
   .prose p.cap { font-size: 9pt; font-style: italic; color: #333; text-align: center; margin-top: 2pt; }
 
   /* кінцівка уроку: «Самостійно» + рамка переходять разом */
@@ -119,6 +120,7 @@
   .prose.theory p.img, .prose.theory p.img + p.cap { float: none; clear: both; width: auto; }
   .prose.theory p.img { margin: 4pt 0 2pt; }
   .prose.theory p.img + p.cap { margin: 1pt 0 6pt; }
-  .prose.theory p.img img { max-height: 52mm; border: 0; }
+  .prose.theory p.img { text-align: center; }
+  .prose.theory p.img img { display: block; margin: 0 auto; max-height: 52mm; border: 0; }
   .prose.theory p.img img[src*="cup-section"] { max-height: 72mm; }
 }
