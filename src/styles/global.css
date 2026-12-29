@@ -151,3 +151,10 @@
 .prose img[src*="/ready-chair.png"], .prose img[src*="/ready-mug-text.png"] { max-width: 55%; }
 
 .prose img[src*="/shapes-tray.png"] { max-width: 62%; }
+
+/* курс «Бази даних»: знімки вікон dat-A на всю ширину, без обтікання (дрібний текст інтерфейсу) */
+@media print {
+  .prose p.img:has(img[src*="/img/databases/"]), .prose p.img:has(img[src*="/img/databases/"]) + p.cap { float: none; clear: both; width: 100%; margin: 3pt 0 5pt; }
+  .prose:not(.theory) p.img img[src*="/img/databases/"] { max-height: 80mm; }
+  .prose.theory p.img img[src*="/img/databases/"] { max-height: 88mm; }
+}
