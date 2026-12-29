@@ -1,5 +1,5 @@
 /* Додається після print.css для теорії: схеми на всю ширину, без обтікання (підписи на схемах мають читатися). */
 p.img { float: none; clear: both; width: auto; margin: 4pt 0 2pt; }
 p.img + p.cap { float: none; clear: both; width: auto; margin: 1pt 0 6pt; }
-p.img img { max-height: 42mm; border: 0; }
-p.img img[src*="cup-section"] { max-height: 58mm; }
+p.img img { max-height: 52mm; border: 0; }
+p.img img[src*="cup-section"] { max-height: 72mm; }
