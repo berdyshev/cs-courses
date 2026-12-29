@@ -26,7 +26,10 @@ const lessonEntries = allEntries
   .filter(e => e.data.type === 'handout')
   .sort((a, b) => a.data.lesson - b.data.lesson);
 
-const shortTitle = `Урок ${lessonNum}`;
+// «Завдання. Тема» — лише заголовок вкладки «Урок» і роздруківка; у меню, списках і назві сторінки — тема
+const topicOf = (t: string) => t.replace(/^Завдання\.\s*/, '');
+const handoutTitle = handoutEntry?.data.title ?? `Урок ${lessonNum}`;
+const shortTitle = topicOf(handoutTitle);
 ---
 <Layout pageTitle={shortTitle}>
   <div class="flex min-h-screen">
@@ -47,7 +50,7 @@ const shortTitle = `Урок ${lessonNum}`;
               }`}
             >
               <span class="mr-2 text-xs font-mono text-gray-400">{String(entry.data.lesson).padStart(2, '0')}</span>
-              Урок {entry.data.lesson}
+              {topicOf(entry.data.title)}
             </a>
           </li>
         ))}
@@ -69,7 +72,7 @@ const shortTitle = `Урок ${lessonNum}`;
           </button>
         </div>
 
-        <h1 id="page-title" class="text-2xl font-bold text-gray-900 mb-6" data-handout={handoutEntry?.data.title ?? shortTitle} data-theory={theoryEntry?.data.title ?? ""}>{handoutEntry?.data.title ?? shortTitle}</h1>
+        <h1 id="page-title" class="text-2xl font-bold text-gray-900 mb-6" data-handout={handoutTitle} data-topic={shortTitle} data-theory={theoryEntry?.data.title ?? ""}>{handoutTitle}</h1>
 
         <div class="no-print mb-6">
           <div class="border-b border-gray-200">
@@ -124,7 +127,7 @@ const shortTitle = `Урок ${lessonNum}`;
     const activeClass = ['border-orange-600', 'text-orange-600'];
     const inactiveClass = ['border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300'];
     const h1 = document.getElementById('page-title');
-    if (h1) h1.textContent = (tab === 'theory' && h1.dataset.theory) ? h1.dataset.theory : h1.dataset.handout;
+    if (h1) h1.textContent = tab === 'theory' && h1.dataset.theory ? h1.dataset.theory : tab === 'teacher' ? h1.dataset.topic : h1.dataset.handout;
     ['handout', 'theory', 'teacher'].forEach(name => {
       const btn = document.getElementById('tab-' + name + '-btn');
       const content = document.getElementById('tab-' + name);
@@ -135,4 +138,28 @@ const shortTitle = `Урок ${lessonNum}`;
       inactiveClass.forEach(c => btn?.classList.toggle(c, !on));
     });
   }
+</script>
+
+<script is:inline>
+  // «Для вчителя»: блоки коду (текст для Classroom) — з перенесенням рядків і кнопкою «Копіювати»
+  document.querySelectorAll('#tab-teacher pre').forEach(pre => {
+    pre.classList.add('copyable');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = 'Копіювати';
+    btn.className = 'copy-btn no-print';
+    btn.addEventListener('click', async () => {
+      const text = pre.querySelector('code')?.innerText ?? pre.innerText;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove();
+      }
+      btn.textContent = 'Скопійовано';
+      setTimeout(() => (btn.textContent = 'Копіювати'), 1500);
+    });
+    pre.parentNode.insertBefore(btn, pre);
+  });
 </script>
