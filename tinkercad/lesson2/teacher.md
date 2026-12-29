@@ -17,3 +17,7 @@ title: "Урок 2. Ознайомлення з редактором Tinkercad"
 ## Файли до завдання
 
 - lego-brick-4x2.png (зразок, зображення в уроці)
+
+## Джерела термінів
+
+Група, Ungroup, копія: довідка по Group (libguides.uthscsa.edu/3Dmodeling/grouping), кнопки перевірено в живому Tinkercad.
