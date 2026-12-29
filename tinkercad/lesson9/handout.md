@@ -1,7 +1,7 @@
 ---
 lesson: 9
 type: handout
-title: "Завдання. Revolve Sketch: шаховий пішак"
+title: "Завдання. Інструмент Revolve Sketch"
 ---
 
 ## Варто знати

@@ -1,7 +1,7 @@
 ---
 lesson: 9
 type: teacher
-title: "Урок 9. Інструмент Revolve Sketch. Шаховий пішак"
+title: "Урок 9. Інструмент Revolve Sketch"
 ---
 
 ## Текст для Classroom

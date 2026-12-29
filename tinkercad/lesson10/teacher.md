@@ -1,7 +1,7 @@
 ---
 lesson: 10
 type: teacher
-title: "Урок 10. Створення анімацій у Tinkercad. Змійка"
+title: "Урок 10. Анімація в Codeblocks"
 ---
 
 ## Текст для Classroom

@@ -1,7 +1,7 @@
 ---
 lesson: 10
 type: handout
-title: "Завдання. Створення анімацій у Tinkercad: змійка"
+title: "Завдання. Анімація в Codeblocks"
 ---
 
 ## Варто знати
