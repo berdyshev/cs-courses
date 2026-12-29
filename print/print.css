@@ -1,0 +1,43 @@
+/* Єдиний стиль роздруківок. Шрифти: PT Sans / PT Mono (SIL OFL), кирилиця є. */
+@import url('fonts.css');
+@page { size: A4; margin: 14mm 16mm 16mm 16mm;
+  @bottom-left  { font: 8pt 'PT Sans', sans-serif; color: #444; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt 'PT Sans', sans-serif; color: #444; } }
+* { box-sizing: border-box; }
+html { font-family: 'PT Sans', 'Liberation Sans', sans-serif; font-size: 10.5pt; line-height: 1.38; color: #000; }
+body { margin: 0; }
+h1 { font-size: 17pt; line-height: 1.2; margin: 0 0 10pt; padding-bottom: 5pt; border-bottom: 2pt solid #000; }
+h2 { font-size: 12pt; margin: 14pt 0 5pt; padding: 0 0 2pt; border-bottom: 0.6pt solid #666; text-transform: uppercase; letter-spacing: .04em; break-after: avoid; }
+h3 { font-size: 10.5pt; margin: 9pt 0 3pt; break-after: avoid; }
+p { margin: 0 0 5pt; orphans: 2; widows: 2; }
+strong { font-weight: 700; }
+code { font-family: 'PT Mono', 'Liberation Mono', monospace; font-size: 9.5pt; background: #eee; border: 0.4pt solid #bbb; border-radius: 2pt; padding: 0 2pt; }
+pre { font-family: 'PT Mono', monospace; font-size: 9.5pt; line-height: 1.3; background: #f2f2f2; border: 0.6pt solid #888; border-left: 3pt solid #000; padding: 4pt 7pt; margin: 4pt 0 7pt; break-inside: avoid; white-space: pre-wrap; }
+pre code { background: none; border: 0; padding: 0; }
+/* «Варто знати» */
+.know { background: #f0f0f0; border: 0.6pt solid #888; border-left: 4pt solid #000; padding: 5pt 9pt 3pt; margin: 0 0 6pt; break-inside: avoid; }
+.know ul { margin: 0 0 2pt; padding-left: 13pt; }
+.know li { margin-bottom: 2.5pt; }
+.know h2 { margin-top: 0; }
+ul { margin: 0 0 6pt; padding-left: 16pt; }
+ol { margin: 0 0 4pt; padding-left: 18pt; }
+li { margin-bottom: 3pt; padding-left: 2pt; }
+ol > li::marker { font-weight: 700; }
+li > p { margin-bottom: 2pt; }
+li > ol, li > ul { margin: 2pt 0 0; }
+li { break-inside: avoid; }
+/* підзаголовок-жирний рядок ("Додавання тексту") */
+p.sub { margin: 8pt 0 3pt; font-weight: 700; font-size: 10.5pt; border-left: 3pt solid #000; padding-left: 6pt; break-after: avoid; }
+/* малюнки */
+figure { margin: 4pt 0 7pt; text-align: center; break-inside: avoid; }
+p.img { text-align: center; margin: 4pt 0 7pt; break-inside: avoid; }
+img { max-width: 62%; max-height: 62mm; border: 0.6pt solid #777; }
+figcaption, p.cap { font-size: 9pt; font-style: italic; color: #333; text-align: center; margin-top: 2pt; }
+/* кінцівка уроку */
+p.finish { margin-top: 10pt; padding: 5pt 9pt; border: 1.2pt solid #000; font-weight: 700; break-inside: avoid; }
+kbd { font: 9pt 'PT Mono', monospace; border: 0.6pt solid #666; border-bottom-width: 1.4pt; border-radius: 2pt; padding: 0 3pt; background: #fff; }
+/* екран (Classroom / браузер) */
+@media screen {
+  body { max-width: 190mm; margin: 0 auto; padding: 12mm 14mm; }
+  img { max-width: 70%; }
+}
