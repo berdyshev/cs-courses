@@ -9,3 +9,4 @@
 - PDF для Classroom і перевірки обсягу: `npm run build`, потім `NODE_PATH=$(npm root -g) node scripts/print-pdf.mjs out tinkercad/1 pygame-zero/3` (береться той самий CSS).
 - Ліміт: урок ≤ 2 сторінки A4. У макет під окремі уроки не підлаштовуємо.
 - Теорія для Classroom: файл `tinkercad/lessonN/theory.md` (front-matter `type: theory`) стає вкладкою «Теорія»; друкується тими самими стилями, схеми на всю ширину без обтікання. PDF: `node scripts/print-pdf.mjs out tinkercad/5:theory`. Заголовок вкладки «Теорія» береться з title у theory.md.
+- Якщо змінили плагін `handout-print.mjs`: перед збіркою `rm -rf node_modules/.astro .astro dist` (Astro кешує відрендерений markdown).

@@ -2,7 +2,7 @@
 // (src/styles/global.css, @media print) могли оформити підзаголовки, малюнки й кінцівку.
 // Правила: p.sub — абзац лише з жирного тексту; p.img — абзац з одним малюнком;
 // p.cap — курсивний підпис одразу після малюнка; p.finish — останній абзац «У кінці уроку…»;
-// div.tail — «Самостійно» + p.finish разом (не розриваються між сторінками).
+// div.tail — останній короткий розділ («Самостійно»,  (не розриваються між сторінками).
 const isWs = (n) => n.type === 'text' && !n.value.trim();
 const el = (n, tag) => n.type === 'element' && (!tag || n.tagName === tag);
 const kids = (n) => (n.children || []).filter((c) => !isWs(c));
@@ -44,10 +44,11 @@ export default function handoutPrint() {
     const last = out.filter((n) => !isWs(n)).at(-1);
     if (last && el(last, 'p') && text(last).startsWith('У кінці уроку')) {
       addClass(last, 'finish');
-      let sub = -1, h2 = -1;
-      out.forEach((n, i) => { if (el(n, 'h2')) h2 = i; if (el(n, 'p') && n.properties?.className?.includes('sub')) sub = i; });
-      if (sub > h2) {
-        const tail = out.splice(sub);
+      // останній розділ («Самостійно» як ## або жирний рядок) — короткий: тримаємо його з рамкою разом
+      let head = -1;
+      out.forEach((n, i) => { if (el(n, 'h2') || (el(n, 'p') && n.properties?.className?.includes('sub'))) head = i; });
+      if (head >= 0 && out.slice(head).filter((n) => !isWs(n)).length <= 4) {
+        const tail = out.splice(head);
         out.push({ type: 'element', tagName: 'div', properties: { className: ['tail'] }, children: tail });
       }
     }
