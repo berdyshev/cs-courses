@@ -1,10 +1,7 @@
 ---
 lesson: 9
+type: handout
 title: "Урок 9. Інструмент Revolve Sketch. Шаховий пішак"
-grade: "11 клас"
-duration: "30–40 хвилин"
-goal: "створити модель обертанням плоского профілю навколо осі"
-status: "готово"
 ---
 
 ## Варто знати
@@ -14,9 +11,9 @@ status: "готово"
 
 ## Завдання
 
-Відео: «11 - Tinkercad урок 3D - Інструмент Revolve sketch.» (9 хв): https://www.youtube.com/watch?v=9GRQo2PsSos. Створи модель шахового пішака за інструкцією.
+Створи модель шахового пішака.
 
-![](img/u8-editor.png)
+![](../img/u8-editor.png)
 
 *Інтерфейс редактора Revolve Sketch: 1 — вісь обертання; 2 — Select and move; 3 — Add & remove points; 4 — Change to corner; 5 — Change to smooth; 6 — Break handles.*
 
@@ -28,10 +25,6 @@ status: "готово"
 6. Зміни колір фігури на **білий**.
 7. Продублюй фігуру й зміни колір копії на **чорний**.
 
-![](img/u8-result.png)
+![](../img/u8-result.png)
 
 У кінці уроку покажи вчителю білого й чорного пішака.
-
-*Джерело: Google-документ «Revolve Sketch. Пішак» (Диск вчителя). Зображення — з цього документа.*
-
-*Завдання «Інструмент Revolve Sketch. Створення шахового пішака» з Classroom (курс «9-А Інформатика»).*

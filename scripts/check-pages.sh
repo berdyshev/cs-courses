@@ -1,6 +1,6 @@
 #!/bin/bash
 # Збирає DOCX з уроку й рахує сторінки (через LibreOffice). Ліміт — 2 сторінки.
-# Використання: scripts/check-pages.sh tinkercad/urok1.md
+# Використання: scripts/check-pages.sh tinkercad/lesson1/handout.md
 set -e
 md="$1"; out=${2:-$(mktemp -d)}
 title=$(grep -m1 '^title:' "$md" | sed 's/^title: *"\(.*\)"/\1/')

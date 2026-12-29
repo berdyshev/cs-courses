@@ -22,14 +22,11 @@ const smartTech = defineCollection({
 });
 
 const tinkercad = defineCollection({
-  loader: glob({ pattern: 'tinkercad/urok*.md', base: '.' }),
+  loader: glob({ pattern: 'tinkercad/lesson*/**.md', base: '.' }),
   schema: z.object({
     lesson: z.number(),
+    type: z.enum(['handout', 'teacher']),
     title: z.string(),
-    grade: z.string(),
-    duration: z.string(),
-    goal: z.string(),
-    status: z.enum(['готово', 'план']).default('план'),
   }),
 });
 
