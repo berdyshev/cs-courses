@@ -30,6 +30,15 @@ const tinkercad = defineCollection({
   }),
 });
 
+const audioVideo = defineCollection({
+  loader: glob({ pattern: 'audio-video/lesson*/**.md', base: '.' }),
+  schema: z.object({
+    lesson: z.number(),
+    type: z.enum(['handout', 'practice', 'theory', 'teacher']),
+    title: z.string(),
+  }),
+});
+
 const dataAnalysis = defineCollection({
   loader: glob({ pattern: 'data-analysis/lesson*/**.md', base: '.' }),
   schema: z.object({
@@ -49,4 +58,4 @@ const databases = defineCollection({
   }),
 });
 
-export const collections = { pygameZero, smartTech, tinkercad, databases, dataAnalysis };
+export const collections = { pygameZero, smartTech, tinkercad, databases, dataAnalysis, audioVideo };

@@ -119,6 +119,11 @@
   .prose figure.img.crop .frame { display: block; overflow: hidden; }
   .prose figure.img.crop img { width: calc(100% / var(--keep)); height: auto; max-width: none; max-height: none; margin: 0; }
   .prose figcaption { font-size: 9pt; line-height: 1.3; color: #333; margin: 2pt 0 0; }
+  /* знімки з іменем w-*: на всю ширину роздруківки (часова шкала, широкі вікна) */
+  .prose figure.img:has(img[src*="/w-"]) { float: none; clear: both; width: 100%; margin: 4pt 0 6pt; }
+  .prose figure.img img[src*="/w-"] { max-height: 58mm; }
+  .prose figure.img img[src*="/w-am-"], .prose figure.img img[src*="/w-or-transition"], .prose figure.img img[src*="/w-or-trim"] { max-height: 42mm; }
+  .prose figure.img img:is([src*="/w-am-pause"], [src*="/w-am-fade"], [src*="/w-or-audio"]) { max-height: 34mm; }
 
   /* кінцівка уроку: «Самостійно» + рамка переходять разом */
   .prose p.finish {
@@ -135,6 +140,25 @@
   .prose.theory h4 { font-size: 10.5pt; margin: 6pt 0 2pt; font-style: italic; }
   .prose.theory figure.img { float: none; clear: both; width: auto; margin: 5pt 0 7pt; }
   .prose.theory figure.img img { display: block; margin: 0 auto; max-width: 100%; max-height: 105mm; border: .6pt solid #999; }
+  /* курс «Аудіо й відео»: висота малюнків підібрана, щоб не лишати порожніх сторінок */
+  .prose.theory figure.img img:is([src*="/am-effects."]) { max-height: 74mm; }
+  .prose.theory figure.img img:is([src*="/effects."]) { max-height: 58mm; }
+  .prose.theory figure.img img:is([src*="/storyboard."]) { max-height: 98mm; }
+  .prose.theory figure.img img:is([src*="/or-export."]) { max-height: 62mm; }
+  .prose.theory figure.img img:is([src*="/am-result."]) { max-height: 68mm; }
+  .prose.theory figure.img img:is([src*="/am-window."]) { max-height: 51mm; }
+  .prose.theory figure.img img:is([src*="/or-subtitles."]) { max-height: 60mm; }
+  .prose.theory figure.img img:is([src*="/shots."]) { max-height: 78mm; }
+  .prose.theory figure.img img:is([src*="/wave."]) { max-height: 50mm; }
+  .prose.theory figure.img img:is([src*="/or-transition."], [src*="/or-pip."]) { max-height: 66mm; }
+  .prose.theory figure.img img:is([src*="/am-select."]) { max-height: 46mm; }
+  .prose.theory figure.img img:is([src*="/captions."], [src*="/fade."]) { max-height: 50mm; }
+  .prose.theory figure.img img:is([src*="/sampling."]) { max-height: 42mm; }
+  .prose.theory figure.img img:is([src*="/bitrate."]) { max-height: 42mm; }
+  .prose.theory figure.img img:is([src*="/or-quality."]) { max-height: 48mm; }
+  .prose.theory figure.img img:is([src*="/thirds."]) { max-height: 46mm; }
+  .prose.theory figure.img img:is([src*="/container."], [src*="/trim."], [src*="/ripple."]) { max-height: 48mm; }
+  .prose.theory figure.img img:is([src*="/or-volume."]) { max-height: 35mm; }
 }
 
 /* значки інтерфейсу в таблицях (Tinkercad): маленькі, у рядок з текстом */
