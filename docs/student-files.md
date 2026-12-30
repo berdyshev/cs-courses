@@ -4,6 +4,8 @@
 
 Щоб змінити файл, оновіть його на Диску через «Керувати версіями»: тоді посилання в роздруківках лишаться чинними. Якщо видалити файл і завантажити новий, коротке посилання перестане працювати.
 
+Назви файлів — англійські слова, не транслітерація. Перейменування на Диску посилання не змінює.
+
 Посилання на файли .py відкривають перегляд (код копіюють), решта одразу завантажує файл.
 
 ## Pygame Zero
@@ -22,17 +24,17 @@
 
 | Файл | Коротке посилання | На Диску |
 |---|---|---|
-| `biblioteka.dta` | https://lnk.ua/WzcDGJmiH | [відкрити](https://drive.google.com/uc?export=download&id=197mufWUMXXPWVaUbGdBJvdDblLFcSRUX) |
-| `biblioteka-4.dta` | https://lnk.ua/k8kThkQ94 | [відкрити](https://drive.google.com/uc?export=download&id=1u5CHEdiuiDGqE_IRZQ8DF35ruz5Wex2i) |
-| `biblioteka-5.dta` | https://lnk.ua/VUKscAzVL | [відкрити](https://drive.google.com/uc?export=download&id=1wGmA4o2r3IH9EJQfGkfpMCNjg8eCXHPR) |
-| `biblioteka-9.dta` | https://lnk.ua/8pvitNmaw | [відкрити](https://drive.google.com/uc?export=download&id=1s89iIzZooN2qt6t8q8HY-k3kXDO0PJSQ) |
-| `gurtky.dta` | https://lnk.ua/LyRXdhVAX | [відкрити](https://drive.google.com/uc?export=download&id=1pViJ4wIsOY3b4oEifNCUbbht29BXviNc) |
-| `gurtky-4.dta` | https://lnk.ua/eTVagFBcC | [відкрити](https://drive.google.com/uc?export=download&id=1dRh3uRimKEI1vILisqk-AbIVej8_Kkgr) |
-| `gurtky-5.dta` | https://lnk.ua/HmbYmS2HS | [відкрити](https://drive.google.com/uc?export=download&id=1GKZF0EhQM6w0x0coYzeP7X8opPv8DhTA) |
-| `gurtky-pomylky.dta` | https://lnk.ua/gM6NELV7c | [відкрити](https://drive.google.com/uc?export=download&id=1Gvxn4PfN337kkRPbFprIufPdHeyYkyES) |
-| `kosmos.dta` | https://lnk.ua/GWVaJgW6p | [відкрити](https://drive.google.com/uc?export=download&id=1y833nOwb7ccfGOWVjvpzzY4EuJKNch0g) |
-| `shema-biblioteky.drawio` | https://lnk.ua/oUhxvghwa | [відкрити](https://drive.google.com/uc?export=download&id=1tAKBHCJtnYzfl4_D8DB0eXt23cfE_vkz) |
-| `typy-zviazkiv.drawio` | https://lnk.ua/HwKQ4TCUk | [відкрити](https://drive.google.com/uc?export=download&id=1hjDA2A3YZ4VeUqE3Xb2JuobB3poIQMCc) |
+| `library.dta` | https://lnk.ua/WzcDGJmiH | [відкрити](https://drive.google.com/uc?export=download&id=197mufWUMXXPWVaUbGdBJvdDblLFcSRUX) |
+| `library-4.dta` | https://lnk.ua/k8kThkQ94 | [відкрити](https://drive.google.com/uc?export=download&id=1u5CHEdiuiDGqE_IRZQ8DF35ruz5Wex2i) |
+| `library-5.dta` | https://lnk.ua/VUKscAzVL | [відкрити](https://drive.google.com/uc?export=download&id=1wGmA4o2r3IH9EJQfGkfpMCNjg8eCXHPR) |
+| `library-9.dta` | https://lnk.ua/8pvitNmaw | [відкрити](https://drive.google.com/uc?export=download&id=1s89iIzZooN2qt6t8q8HY-k3kXDO0PJSQ) |
+| `clubs.dta` | https://lnk.ua/LyRXdhVAX | [відкрити](https://drive.google.com/uc?export=download&id=1pViJ4wIsOY3b4oEifNCUbbht29BXviNc) |
+| `clubs-4.dta` | https://lnk.ua/eTVagFBcC | [відкрити](https://drive.google.com/uc?export=download&id=1dRh3uRimKEI1vILisqk-AbIVej8_Kkgr) |
+| `clubs-5.dta` | https://lnk.ua/HmbYmS2HS | [відкрити](https://drive.google.com/uc?export=download&id=1GKZF0EhQM6w0x0coYzeP7X8opPv8DhTA) |
+| `clubs-errors.dta` | https://lnk.ua/gM6NELV7c | [відкрити](https://drive.google.com/uc?export=download&id=1Gvxn4PfN337kkRPbFprIufPdHeyYkyES) |
+| `space.dta` | https://lnk.ua/GWVaJgW6p | [відкрити](https://drive.google.com/uc?export=download&id=1y833nOwb7ccfGOWVjvpzzY4EuJKNch0g) |
+| `library-schema.drawio` | https://lnk.ua/oUhxvghwa | [відкрити](https://drive.google.com/uc?export=download&id=1tAKBHCJtnYzfl4_D8DB0eXt23cfE_vkz) |
+| `relationship-types.drawio` | https://lnk.ua/HwKQ4TCUk | [відкрити](https://drive.google.com/uc?export=download&id=1hjDA2A3YZ4VeUqE3Xb2JuobB3poIQMCc) |
 
 ## Аналіз даних, 10 клас
 
@@ -40,19 +42,19 @@
 
 | Файл | Коротке посилання | На Диску |
 |---|---|---|
-| `bufet.csv` | https://lnk.ua/GGpUhaeWS | [відкрити](https://drive.google.com/uc?export=download&id=18EqyMproWsKSLjx5Q6rgc1pcYqa0fzKG) |
-| `co2-soniachna.csv` | https://lnk.ua/audd64s39 | [відкрити](https://drive.google.com/uc?export=download&id=19eFetBygF5QtqKwO8GvPq_uA_VMMOywx) |
-| `diagramy-1.csv` | https://lnk.ua/gsM6rAnqS | [відкрити](https://drive.google.com/uc?export=download&id=1xjM3kKEdoheD-LuKO9zZbEIqfreinVkf) |
-| `diagramy-2.csv` | https://lnk.ua/gvkvhrToD | [відкрити](https://drive.google.com/uc?export=download&id=1_FV1ExicSYnY3BlUix20wVLyARQEA4yR) |
-| `elektroenerhiia.csv` | https://lnk.ua/b8KPdxd5w | [відкрити](https://drive.google.com/uc?export=download&id=1R-Ah9reuB-x1bilPGovCxCYJ0nY3Wqw7) |
-| `klimat.csv` | https://lnk.ua/V2wwqUqu5 | [відкрити](https://drive.google.com/uc?export=download&id=1COHbYoE0js0N17JBTHoUW8z61MTWDZJr) |
-| `krytyka.csv` | https://lnk.ua/TSXbQFa4X | [відкрити](https://drive.google.com/uc?export=download&id=1xmZku_d3arvyWFDUtXan3EOuCOPvUeMn) |
-| `naselennia.csv` | https://lnk.ua/6vqMkMc5p | [відкрити](https://drive.google.com/uc?export=download&id=1KQ3aVjieV4Lw57EDu2q2q_ANZoPOOb7Z) |
-| `oblasti.csv` | https://lnk.ua/wzysXzN7U | [відкрити](https://drive.google.com/uc?export=download&id=19LkrSHQlMtQwVn6I6SUPZFQbWiK2bI77) |
-| `pohoda.csv` | https://lnk.ua/gTNhXN7Rs | [відкрити](https://drive.google.com/uc?export=download&id=1R47St1J_elAHEG2MBvfgnYc1RArUY9Pp) |
-| `povitria.csv` | https://lnk.ua/fDr692zYw | [відкрити](https://drive.google.com/uc?export=download&id=1sF3b2k4jpEffbZliyVS6HxFOh2mSqa2n) |
-| `rozmiry-doroha.csv` | https://lnk.ua/FzqKdWjTJ | [відкрити](https://drive.google.com/uc?export=download&id=1VuV6ASN154yy3OSiA7rieP7PjfiTxxLf) |
-| `zarplaty.csv` | https://lnk.ua/smFJqYwcY | [відкрити](https://drive.google.com/uc?export=download&id=1v2Vql80GdADHF0XVTFNg6D2tBF9O8_DV) |
+| `canteen.csv` | https://lnk.ua/GGpUhaeWS | [відкрити](https://drive.google.com/uc?export=download&id=18EqyMproWsKSLjx5Q6rgc1pcYqa0fzKG) |
+| `co2-solar.csv` | https://lnk.ua/audd64s39 | [відкрити](https://drive.google.com/uc?export=download&id=19eFetBygF5QtqKwO8GvPq_uA_VMMOywx) |
+| `charts-1.csv` | https://lnk.ua/gsM6rAnqS | [відкрити](https://drive.google.com/uc?export=download&id=1xjM3kKEdoheD-LuKO9zZbEIqfreinVkf) |
+| `charts-2.csv` | https://lnk.ua/gvkvhrToD | [відкрити](https://drive.google.com/uc?export=download&id=1_FV1ExicSYnY3BlUix20wVLyARQEA4yR) |
+| `electricity.csv` | https://lnk.ua/b8KPdxd5w | [відкрити](https://drive.google.com/uc?export=download&id=1R-Ah9reuB-x1bilPGovCxCYJ0nY3Wqw7) |
+| `climate.csv` | https://lnk.ua/V2wwqUqu5 | [відкрити](https://drive.google.com/uc?export=download&id=1COHbYoE0js0N17JBTHoUW8z61MTWDZJr) |
+| `critique.csv` | https://lnk.ua/TSXbQFa4X | [відкрити](https://drive.google.com/uc?export=download&id=1xmZku_d3arvyWFDUtXan3EOuCOPvUeMn) |
+| `population.csv` | https://lnk.ua/6vqMkMc5p | [відкрити](https://drive.google.com/uc?export=download&id=1KQ3aVjieV4Lw57EDu2q2q_ANZoPOOb7Z) |
+| `regions.csv` | https://lnk.ua/wzysXzN7U | [відкрити](https://drive.google.com/uc?export=download&id=19LkrSHQlMtQwVn6I6SUPZFQbWiK2bI77) |
+| `weather.csv` | https://lnk.ua/gTNhXN7Rs | [відкрити](https://drive.google.com/uc?export=download&id=1R47St1J_elAHEG2MBvfgnYc1RArUY9Pp) |
+| `air-quality.csv` | https://lnk.ua/fDr692zYw | [відкрити](https://drive.google.com/uc?export=download&id=1sF3b2k4jpEffbZliyVS6HxFOh2mSqa2n) |
+| `sizes-commute.csv` | https://lnk.ua/FzqKdWjTJ | [відкрити](https://drive.google.com/uc?export=download&id=1VuV6ASN154yy3OSiA7rieP7PjfiTxxLf) |
+| `salaries.csv` | https://lnk.ua/smFJqYwcY | [відкрити](https://drive.google.com/uc?export=download&id=1v2Vql80GdADHF0XVTFNg6D2tBF9O8_DV) |
 
 ## Аудіо й відео, 10 клас
 
@@ -60,7 +62,7 @@
 
 | Файл | Коротке посилання | На Диску |
 |---|---|---|
-| `odyn-den.zip` | https://lnk.ua/VBBWuvKdb | [відкрити](https://drive.google.com/uc?export=download&id=1vqIHjMTifRX5pu1Xw-mAj0nfvXrlKDic) |
-| `holos.wav` | https://lnk.ua/rcYyUzwEs | [відкрити](https://drive.google.com/uc?export=download&id=1rgquSToAtN0ISi4e8zxODo04xF1Jbnwh) |
-| `holos-syryi.wav` | https://lnk.ua/wsoZLG8KF | [відкрити](https://drive.google.com/uc?export=download&id=1uwz8qrwF_AGm8MJ7rXT9jBmoJdRLXkkI) |
-| `zrazok.srt` | https://lnk.ua/6FcPc6Fr8 | [відкрити](https://drive.google.com/uc?export=download&id=1qFCdZ_oTSulXFJJOZao8OzOXq3EjHHj_) |
+| `one-day.zip` | https://lnk.ua/2QivGuRw9 | [відкрити](https://drive.google.com/uc?export=download&id=1mx04cA_eHFd3Jyqn7xPe4etMgYyAvUAF) |
+| `voice.wav` | https://lnk.ua/rcYyUzwEs | [відкрити](https://drive.google.com/uc?export=download&id=1rgquSToAtN0ISi4e8zxODo04xF1Jbnwh) |
+| `voice-raw.wav` | https://lnk.ua/wsoZLG8KF | [відкрити](https://drive.google.com/uc?export=download&id=1uwz8qrwF_AGm8MJ7rXT9jBmoJdRLXkkI) |
+| `sample.srt` | https://lnk.ua/6FcPc6Fr8 | [відкрити](https://drive.google.com/uc?export=download&id=1qFCdZ_oTSulXFJJOZao8OzOXq3EjHHj_) |

@@ -19,7 +19,7 @@ These rules override the rest of the file.
 - Links are public and must not contain names or other personal data.
 - Token: use `LNK_API_TOKEN` if it is set, otherwise `public` without asking. This repository is public: never write a token to a file here, `.env` included.
 - Before shortening, look the file up in `docs/student-files.md` and reuse its short link. Add every new link to that table.
-- A link made with the `public` token belongs to no account, so nobody can redirect it later. To change a file, update it on Drive in place so that its link stays the same.
+- A link made with the `public` token belongs to no account, so nobody can redirect it later. To change a file and keep its link, the teacher replaces it on Drive with «Керувати версіями». The Drive connector can rename a file in place but cannot replace its contents: a re-uploaded file needs a new short link.
 - After creating a link, open it and check that it leads to the right file.
 
 ## Shorten a URL
