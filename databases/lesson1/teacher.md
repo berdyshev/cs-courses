@@ -38,3 +38,5 @@ title: "Урок 1. Бази даних і СКБД"
 - Радіуси супутників: https://ssd.jpl.nasa.gov/sats/phys_par/
 - Відкриття супутників: https://ssd.jpl.nasa.gov/sats/discovery.html
 - Програма dat-A та її довідка: https://dat-a.pp.ua/
+- Види баз даних: https://www.mongodb.com/resources/basics/databases/types
+- Рейтинг поширеності СКБД: https://db-engines.com/en/ranking
