@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" font-family="PT Sans, Arial, sans-serif" font-size="19">
+<rect width="640" height="170" fill="#fff"/>
+<rect x="20" y="78" width="600" height="6" fill="#aab2b8"/>
+<g fill="#1f5a8c"><path d="M150 40h-72q-22 0-30 30h102z"/><circle cx="75" cy="73" r="7"/><circle cx="128" cy="73" r="7"/></g>
+<g fill="#d9534f"><path d="M490 40h72q22 0 30 30H490z"/><circle cx="512" cy="73" r="7"/><circle cx="565" cy="73" r="7"/></g>
+<g stroke-width="3" fill="none"><path d="M225 56h-60m9-7-9 7 9 7" stroke="#1f5a8c"/><path d="M415 56h60m-9-7 9 7-9 7" stroke="#d9534f"/></g>
+<circle cx="280" cy="81" r="8" fill="#222"/>
+<g fill="#222" text-anchor="middle"><text x="280" y="62">станція A</text><text x="100" y="26">60 км/год</text><text x="540" y="26">100 км/год</text><text x="320" y="146">400 км</text></g>
+<g stroke="#222" stroke-width="2" fill="none"><path d="M48 104v16M592 104v16M48 112h544"/></g>
+</svg>

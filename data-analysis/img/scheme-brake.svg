@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" font-family="PT Sans, Arial, sans-serif" font-size="19">
-<rect width="640" height="190" fill="#fff"/>
-<rect x="20" y="78" width="600" height="14" fill="#d5dade"/>
-<g fill="#1f5a8c"><path d="M24 62h70v-14l-14-2-10-14H46L38 46H24z"/><circle cx="41" cy="66" r="10"/><circle cx="78" cy="66" r="10"/></g>
-<g fill="#1f5a8c" opacity=".45"><path d="M534 62h70v-14l-14-2-10-14h-24l-8 14h-14z"/><circle cx="551" cy="66" r="10"/><circle cx="588" cy="66" r="10"/></g>
-<rect x="94" y="100" width="270" height="22" fill="#f2b84b"/><rect x="364" y="100" width="240" height="22" fill="#d9534f"/>
-<g fill="#222" text-anchor="middle"><text x="229" y="146">шлях реакції</text><text x="229" y="168">13,9 м</text><text x="484" y="146">гальмівний шлях</text><text x="484" y="168">12,3 м</text></g>
-<text x="94" y="22" fill="#222">Водій помітив перешкоду</text><text x="604" y="22" text-anchor="end" fill="#222">Авто зупинилося</text>
-</svg>
