@@ -35,4 +35,4 @@ PDF завдання, PDF теорії. Для другого уроку на т
 
 ## Після розділу
 
-Тематичний тест до всього розділу (закритий документ із ключем на вашому Google Диску, папка «10 клас»): https://docs.google.com/document/d/1X6i25NBVkdyrPeVgzLlULl2hczoR3G0wiR6VU-35YLs/edit
+Тематичний тест до всього розділу (закритий документ із ключем на вашому Google Диску, папка «10 клас»): https://docs.google.com/document/d/1hrUu1ngYkw1bzkJr-WjnLjNrkcYvcOLFs3WAKt1qavw/edit
