@@ -34,3 +34,9 @@ PDF завдання, PDF теорії. Для другого уроку на т
 
 - Редагування звуку в AudioMass (SimplyStep, англійською, 2 хв): https://youtu.be/zYP9YhqLl9c. Виділення, вирізання, шумозаглушення, нормалізація.
 - Наростання й затихання в AudioMass (англійською, 3 хв): https://youtu.be/N18E5oEsYss. Підходить до додаткової практики.
+
+## Джерела
+
+- Шумозаглушення: https://manual.audacityteam.org/man/noise_reduction.html
+- Компресор і лімітер: https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter
+- Ефекти AudioMass (відкритий код): https://github.com/pkalogiros/AudioMass

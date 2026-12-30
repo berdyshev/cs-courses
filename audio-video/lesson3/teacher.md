@@ -20,6 +20,8 @@ title: "Урок 3. Зйомка відео"
 
 PDF завдання, PDF теорії. Для другого уроку на тиждень: PDF додаткової практики.
 
+**Якщо 1 година на тиждень:** на уроці знімають кліпи (кроки 1–8), голос записують удома.
+
 **Якщо 2 години на тиждень:** перший урок — зйомка (кроки 1–8), другий — додаткова практика про чистий запис голосу. Вона замінює кроки 9–12.
 
 ## Нотатки до уроку
@@ -37,3 +39,4 @@ PDF завдання, PDF теорії. Для другого уроку на т
 
 - Плани й ракурси: https://www.adobe.com/ua/creativecloud/video/production/cinematography/camera-shots-and-angles
 - Згода на зйомку, стаття 307 Цивільного кодексу України: https://protocol.ua/ua/tsivilniy_kodeks_ukraini_stattya_307/
+- Фото: Vanessa Loring, Pexels: https://www.pexels.com/@vanessa-loring/. Умови ліцензії: https://www.pexels.com/license/

@@ -123,7 +123,7 @@
   .prose figure.img:has(img[src*="/w-"]) { float: none; clear: both; width: 100%; margin: 4pt 0 6pt; }
   .prose figure.img img[src*="/w-"] { max-height: 58mm; }
   .prose figure.img img[src*="/w-am-"], .prose figure.img img[src*="/w-or-transition"], .prose figure.img img[src*="/w-or-trim"] { max-height: 42mm; }
-  .prose figure.img img:is([src*="/w-am-pause"], [src*="/w-am-fade"]) { max-height: 34mm; }
+  .prose figure.img img:is([src*="/w-am-pause"], [src*="/w-am-fade"], [src*="/w-or-audio"]) { max-height: 34mm; }
 
   /* кінцівка уроку: «Самостійно» + рамка переходять разом */
   .prose p.finish {
@@ -141,7 +141,9 @@
   .prose.theory figure.img { float: none; clear: both; width: auto; margin: 5pt 0 7pt; }
   .prose.theory figure.img img { display: block; margin: 0 auto; max-width: 100%; max-height: 105mm; border: .6pt solid #999; }
   /* курс «Аудіо й відео»: висота малюнків підібрана, щоб не лишати порожніх сторінок */
-  .prose.theory figure.img img:is([src*="/am-effects."]) { max-height: 100mm; }
+  .prose.theory figure.img img:is([src*="/am-effects."]) { max-height: 74mm; }
+  .prose.theory figure.img img:is([src*="/effects."]) { max-height: 58mm; }
+  .prose.theory figure.img img:is([src*="/storyboard."]) { max-height: 78mm; }
   .prose.theory figure.img img:is([src*="/or-export."]) { max-height: 52mm; }
   .prose.theory figure.img img:is([src*="/am-result."]) { max-height: 68mm; }
   .prose.theory figure.img img:is([src*="/am-window."]) { max-height: 51mm; }
