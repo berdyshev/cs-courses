@@ -1,7 +1,8 @@
 ---
-lesson: 9
-type: theory
+lesson: 6
+type: theory3
 title: "Revolve sketch: тіла обертання"
+tab: "Конспект: Revolve"
 ---
 
 **Пригадайте**

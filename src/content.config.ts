@@ -25,8 +25,9 @@ const tinkercad = defineCollection({
   loader: glob({ pattern: 'tinkercad/lesson*/**.md', base: '.' }),
   schema: z.object({
     lesson: z.number(),
-    type: z.enum(['handout', 'theory', 'teacher']),
+    type: z.enum(['handout', 'theory', 'practice2', 'theory2', 'practice3', 'theory3', 'teacher']),
     title: z.string(),
+    tab: z.string().optional(), // напис на вкладці додаткового завдання
   }),
 });
 

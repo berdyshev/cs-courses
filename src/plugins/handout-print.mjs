@@ -14,6 +14,8 @@ const stem = (src = '') => (src.split('/').pop() || '').replace(/\..*$/, '');
 const CROP = { 'live-codeblocks': 0.62, 'u9-p24_30': 0.43, 'u9-p25_31': 0.545 };
 const HALF = ['u8-editor', 'live-codeblocks'];
 const WIDE = ['live-editor'];
+// окремою смугою на аркуші, без обтікання: програми з блоків і кадри, де треба прочитати числа
+const BAND = ['code-cube', 'code-snowman', 'code-ring-toy', 'frames-cube'];
 const BLOCKS = ['u9-p24_30', 'u9-p25_31'];
 
 export default function handoutPrint() {
@@ -38,6 +40,7 @@ export default function handoutPrint() {
         n.children = [k[0]];
         addClass(n, 'img');
         if (BLOCKS.includes(s)) addClass(n, 'blocks');
+        else if (BAND.includes(s)) addClass(n, 'band');
         else if (HALF.includes(s)) addClass(n, 'half');
         else if (WIDE.includes(s)) addClass(n, 'wide');
         if (CROP[s]) {
