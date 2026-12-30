@@ -1,7 +1,7 @@
 // Розмітка роздруківок: додає класи елементам верхнього рівня, щоб стилі друку
 // (src/styles/global.css, @media print) могли оформити підзаголовки, малюнки й кінцівку.
-// Правила: p.sub — абзац лише з жирного тексту; p.img — абзац з одним малюнком;
-// p.cap — курсивний підпис одразу після малюнка; p.finish — останній абзац «У кінці уроку…»;
+// Правила: p.sub — абзац лише з жирного тексту; figure.img — малюнок разом із підписом (figcaption),
+// у md це абзац з одним ![](…) і, за потреби, курсивний абзац одразу після нього; p.finish — останній абзац «У кінці уроку…»;
 // div.tail — останній короткий розділ («Самостійно»,  (не розриваються між сторінками).
 const isWs = (n) => n.type === 'text' && !n.value.trim();
 const el = (n, tag) => n.type === 'element' && (!tag || n.tagName === tag);
@@ -30,20 +30,36 @@ export default function handoutPrint() {
         flush();
       } else out.push(n);
     }
-    out.forEach((n, i) => {
+    out.forEach((n) => {
       if (!el(n, 'p')) return;
       const k = kids(n);
       if (k.length === 1 && el(k[0], 'strong')) addClass(n, 'sub');
       else if (k.length === 1 && el(k[0], 'img')) {
         const s = stem(String(k[0].properties?.src));
+        n.tagName = 'figure';
+        n.children = [k[0]];
         addClass(n, 'img');
         if (FULL.includes(s)) addClass(n, 'full');
         else if (BLOCKS.includes(s)) addClass(n, 'blocks');
         else if (HALF.includes(s)) addClass(n, 'half');
         else if (WIDE.includes(s)) addClass(n, 'wide');
-        if (CROP[s]) { addClass(n, 'crop'); n.properties.style = `--keep:${CROP[s]}`; }
-      } else if (k.length === 1 && el(k[0], 'em') && i > 0 && out[i - 1].properties?.className?.includes('img')) addClass(n, 'cap');
+        if (CROP[s]) {
+          addClass(n, 'crop');
+          n.children = [{ type: 'element', tagName: 'span', properties: { className: ['frame'], style: `--keep:${CROP[s]}` }, children: [k[0]] }];
+        }
+      }
     });
+    // курсивний абзац одразу після малюнка стає його підписом
+    for (let i = 0; i < out.length; i++) {
+      if (!el(out[i], 'figure')) continue;
+      let j = i + 1;
+      while (out[j] && isWs(out[j])) j++;
+      const c = out[j] && el(out[j], 'p') ? kids(out[j]) : [];
+      if (c.length === 1 && el(c[0], 'em')) {
+        out[i].children.push({ type: 'element', tagName: 'figcaption', properties: {}, children: c[0].children });
+        out.splice(i + 1, j - i);
+      }
+    }
     const last = out.filter((n) => !isWs(n)).at(-1);
     if (last && el(last, 'p') && text(last).startsWith('У кінці уроку')) {
       addClass(last, 'finish');
