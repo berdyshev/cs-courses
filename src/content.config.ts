@@ -36,6 +36,7 @@ const databases = defineCollection({
     lesson: z.number(),
     type: z.enum(['handout', 'practice2', 'practice3', 'theory', 'teacher']),
     title: z.string(),
+    grade9: z.boolean().optional(), // урок підходить і для 9 класу
   }),
 });
 

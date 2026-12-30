@@ -2,6 +2,7 @@
 lesson: 3
 type: handout
 title: "Завдання. Структура таблиці бази даних"
+grade9: true
 ---
 
 ## Варто знати

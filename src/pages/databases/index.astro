@@ -24,6 +24,7 @@ const lessonEntries = entries
           >
             <span class="text-xs font-mono text-gray-400 w-6">{String(entry.data.lesson).padStart(2, '0')}</span>
             <span class="text-gray-800 font-medium">{entry.data.title.replace(/^Завдання\.\s*/, '')}</span>
+            {entry.data.grade9 && <span class="ml-auto text-xs text-purple-700 bg-purple-50 rounded px-2 py-0.5 whitespace-nowrap">і для 9 класу</span>}
           </a>
         </li>
       ))}
