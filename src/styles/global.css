@@ -189,5 +189,5 @@
 /* теорія 8 і 10: порівняння «до» і «після» */
 .prose.theory figure.img img[src*="/points-"] { max-width: 90%; }
 .prose.theory figure.img img[src*="/live-codeblocks.png"] { max-width: 80%; }
-.prose.theory figure.img img[src*="/code-stairs.png"] { max-width: 56%; }
+.prose.theory figure.img img[src*="/code-stairs.png"] { max-width: 52%; }
 .prose.theory figure.img img[src*="/ready-stairs.png"] { max-width: 84%; }
