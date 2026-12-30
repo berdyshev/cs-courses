@@ -42,18 +42,18 @@
 
 | Файл | Коротке посилання | На Диску |
 |---|---|---|
-| `canteen.csv` | https://lnk.ua/GGpUhaeWS | [відкрити](https://drive.google.com/uc?export=download&id=18EqyMproWsKSLjx5Q6rgc1pcYqa0fzKG) |
+| `canteen-sales.csv` | https://lnk.ua/GGpUhaeWS | [відкрити](https://drive.google.com/uc?export=download&id=18EqyMproWsKSLjx5Q6rgc1pcYqa0fzKG) |
 | `co2-solar.csv` | https://lnk.ua/audd64s39 | [відкрити](https://drive.google.com/uc?export=download&id=19eFetBygF5QtqKwO8GvPq_uA_VMMOywx) |
 | `charts-1.csv` | https://lnk.ua/gsM6rAnqS | [відкрити](https://drive.google.com/uc?export=download&id=1xjM3kKEdoheD-LuKO9zZbEIqfreinVkf) |
 | `charts-2.csv` | https://lnk.ua/gvkvhrToD | [відкрити](https://drive.google.com/uc?export=download&id=1_FV1ExicSYnY3BlUix20wVLyARQEA4yR) |
 | `electricity.csv` | https://lnk.ua/b8KPdxd5w | [відкрити](https://drive.google.com/uc?export=download&id=1R-Ah9reuB-x1bilPGovCxCYJ0nY3Wqw7) |
 | `climate.csv` | https://lnk.ua/V2wwqUqu5 | [відкрити](https://drive.google.com/uc?export=download&id=1COHbYoE0js0N17JBTHoUW8z61MTWDZJr) |
-| `critique.csv` | https://lnk.ua/TSXbQFa4X | [відкрити](https://drive.google.com/uc?export=download&id=1xmZku_d3arvyWFDUtXan3EOuCOPvUeMn) |
+| `misleading-data.csv` | https://lnk.ua/TSXbQFa4X | [відкрити](https://drive.google.com/uc?export=download&id=1xmZku_d3arvyWFDUtXan3EOuCOPvUeMn) |
 | `population.csv` | https://lnk.ua/6vqMkMc5p | [відкрити](https://drive.google.com/uc?export=download&id=1KQ3aVjieV4Lw57EDu2q2q_ANZoPOOb7Z) |
 | `regions.csv` | https://lnk.ua/wzysXzN7U | [відкрити](https://drive.google.com/uc?export=download&id=19LkrSHQlMtQwVn6I6SUPZFQbWiK2bI77) |
 | `weather.csv` | https://lnk.ua/gTNhXN7Rs | [відкрити](https://drive.google.com/uc?export=download&id=1R47St1J_elAHEG2MBvfgnYc1RArUY9Pp) |
 | `air-quality.csv` | https://lnk.ua/fDr692zYw | [відкрити](https://drive.google.com/uc?export=download&id=1sF3b2k4jpEffbZliyVS6HxFOh2mSqa2n) |
-| `sizes-commute.csv` | https://lnk.ua/FzqKdWjTJ | [відкрити](https://drive.google.com/uc?export=download&id=1VuV6ASN154yy3OSiA7rieP7PjfiTxxLf) |
+| `shoes-commute.csv` | https://lnk.ua/FzqKdWjTJ | [відкрити](https://drive.google.com/uc?export=download&id=1VuV6ASN154yy3OSiA7rieP7PjfiTxxLf) |
 | `salaries.csv` | https://lnk.ua/smFJqYwcY | [відкрити](https://drive.google.com/uc?export=download&id=1v2Vql80GdADHF0XVTFNg6D2tBF9O8_DV) |
 
 ## Аудіо й відео, 10 клас
