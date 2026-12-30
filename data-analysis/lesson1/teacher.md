@@ -1,7 +1,7 @@
 ---
 lesson: 1
 type: teacher
-title: "Дані та набори даних"
+title: "Набори даних"
 ---
 
 ## Текст для Classroom

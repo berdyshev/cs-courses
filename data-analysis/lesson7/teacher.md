@@ -1,7 +1,7 @@
 ---
 lesson: 7
 type: teacher
-title: "Тренд і прогноз"
+title: "Прогнозування за трендом"
 ---
 
 ## Текст для Classroom
