@@ -143,19 +143,20 @@
   /* курс «Аудіо й відео»: висота малюнків підібрана, щоб не лишати порожніх сторінок */
   .prose.theory figure.img img:is([src*="/am-effects."]) { max-height: 74mm; }
   .prose.theory figure.img img:is([src*="/effects."]) { max-height: 58mm; }
-  .prose.theory figure.img img:is([src*="/storyboard."]) { max-height: 78mm; }
-  .prose.theory figure.img img:is([src*="/or-export."]) { max-height: 52mm; }
+  .prose.theory figure.img img:is([src*="/storyboard."]) { max-height: 98mm; }
+  .prose.theory figure.img img:is([src*="/or-export."]) { max-height: 62mm; }
   .prose.theory figure.img img:is([src*="/am-result."]) { max-height: 68mm; }
   .prose.theory figure.img img:is([src*="/am-window."]) { max-height: 51mm; }
-  .prose.theory figure.img img:is([src*="/or-subtitles."]) { max-height: 72mm; }
-  .prose.theory figure.img img:is([src*="/shots."]) { max-height: 54mm; }
+  .prose.theory figure.img img:is([src*="/or-subtitles."]) { max-height: 60mm; }
+  .prose.theory figure.img img:is([src*="/shots."]) { max-height: 78mm; }
   .prose.theory figure.img img:is([src*="/wave."]) { max-height: 50mm; }
-  .prose.theory figure.img img:is([src*="/or-transition."], [src*="/am-select."], [src*="/or-pip."]) { max-height: 46mm; }
+  .prose.theory figure.img img:is([src*="/or-transition."], [src*="/or-pip."]) { max-height: 66mm; }
+  .prose.theory figure.img img:is([src*="/am-select."]) { max-height: 46mm; }
   .prose.theory figure.img img:is([src*="/captions."], [src*="/fade."]) { max-height: 50mm; }
   .prose.theory figure.img img:is([src*="/sampling."]) { max-height: 42mm; }
-  .prose.theory figure.img img:is([src*="/bitrate."]) { max-height: 38mm; }
-  .prose.theory figure.img img:is([src*="/or-quality."]) { max-height: 38mm; }
-  .prose.theory figure.img img:is([src*="/thirds."]) { max-height: 31mm; }
+  .prose.theory figure.img img:is([src*="/bitrate."]) { max-height: 42mm; }
+  .prose.theory figure.img img:is([src*="/or-quality."]) { max-height: 48mm; }
+  .prose.theory figure.img img:is([src*="/thirds."]) { max-height: 46mm; }
   .prose.theory figure.img img:is([src*="/container."], [src*="/trim."], [src*="/ripple."]) { max-height: 48mm; }
   .prose.theory figure.img img:is([src*="/or-volume."]) { max-height: 35mm; }
 }
