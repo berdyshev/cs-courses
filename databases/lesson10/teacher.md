@@ -19,7 +19,7 @@ title: "Урок 10. Підсумкові запити"
 ## Що прикріпити
 
 - PDF завдання (вкладка «Урок») і PDF теорії (вкладка «Теорія»).
-- Заготовка: biblioteka.dta, https://lnk.ua/WzcDGJmiH.
+- Заготовка: library.dta, https://lnk.ua/WzcDGJmiH.
 
 ## На що звернути увагу
 
