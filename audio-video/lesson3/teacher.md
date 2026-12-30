@@ -1,7 +1,7 @@
 ---
 lesson: 3
 type: teacher
-title: "Урок 3. Зйомка й запис звуку"
+title: "Урок 3. Зйомка відео"
 ---
 
 ## Текст для Classroom

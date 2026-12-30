@@ -1,7 +1,7 @@
 ---
 lesson: 5
 type: teacher
-title: "Урок 5. Імпорт і нарізка відео"
+title: "Урок 5. Цифрове відео"
 ---
 
 ## Текст для Classroom
