@@ -1,7 +1,7 @@
 ---
 // Спільна сторінка уроку для всіх курсів із вкладками.
-// На екрані над вкладками один незмінний H1 з темою. На аркуші замість нього один заголовок «Завдання. Тема»,
-// «Конспект. Тема»; назва документа (і файлу PDF) — «Тема – Вкладка».
+// На екрані над вкладками один незмінний H1 з темою. На аркуші замість нього один заголовок «Тема. Завдання»,
+// «Тема. Конспект»; назва документа (і файлу PDF) — «Тема – Вкладка».
 import Layout from '../layouts/Layout.astro';
 import { topicOf } from '../lib/topic';
 
@@ -15,9 +15,9 @@ const ACCENTS = {
 
 interface Tab {
   id: string;            // handout, theory, teacher, homework, practice2…
-  label: string;         // назва вкладки, вона ж у заголовку аркуша й у назві документа
+  label: string;         // назва вкладки, вона ж у кінці заголовка аркуша й у назві документа
   Content: any;          // відрендерений md або null
-  sheet?: string;        // початок заголовка на аркуші, якщо він інший, ніж назва вкладки
+  sheet?: string;        // кінець заголовка на аркуші, якщо він інший, ніж назва вкладки
   title?: string;        // власна назва матеріалу, якщо вона інша, ніж тема (додаткові практичні)
 }
 interface Props {
@@ -92,7 +92,7 @@ const docTitle = (t: Tab) => `${topic} – ${t.label}`;
 
         {tabs.map((t, i) => (
           <div id={`tab-${t.id}`} class:list={['tab-panel', { hidden: i !== 0 }]} role="tabpanel" aria-labelledby={`tab-${t.id}-btn`} data-doc-title={docTitle(t)}>
-            <p class="sheet-title">{t.sheet ?? t.label}. {ownTitle(t) || topic}</p>
+            <p class="sheet-title">{ownTitle(t) || topic}. {t.sheet ?? t.label}</p>
             {ownTitle(t) && <p class="no-print text-lg font-semibold text-gray-700 mb-4">{ownTitle(t)}</p>}
             <div class:list={['prose max-w-none', { theory: t.id === 'theory' }]}>
               {t.Content ? <t.Content /> : <p>Матеріал відсутній</p>}
