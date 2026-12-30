@@ -148,6 +148,8 @@
 .prose.theory p.img img[src*="/align.png"], .prose.theory p.img img[src*="/ready-lego.png"] { max-width: 62%; }
 
 /* portrait готові моделі (стілець, чашка з написом): не на всю ширину */
+.prose.theory p.img img[src*="/ready-tree.png"] { max-width: 30%; }
+.prose.theory p.img img[src*="/ready-forest.png"] { max-width: 62%; }
 .prose img[src*="/ready-chair.png"], .prose img[src*="/ready-mug-text.png"] { max-width: 55%; }
 
 .prose img[src*="/shapes-tray.png"] { max-width: 62%; }
