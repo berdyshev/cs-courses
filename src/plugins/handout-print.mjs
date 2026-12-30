@@ -15,7 +15,7 @@ const CROP = { 'live-codeblocks': 0.62, 'u9-p24_30': 0.43, 'u9-p25_31': 0.545 };
 const HALF = ['u8-editor', 'live-codeblocks'];
 const WIDE = ['live-editor', 'salaries-ready', 'shoes-ready', 'pivot-sum', 'credit-ready', 'scale-cut', 'chart-stacked'];
 // data-analysis: широкі таблиці з діаграмами — на всю ширину, без обтікання
-const FULL = ['charts-basic-ready', 'charts2-ready', 'deposit-ready', 'trains-ready', 'trip-ready', 'births-ready', 'users-part', 'trend-ready', 'climate-ready', 'pivot-dates', 'box-ready', 'fence-ready', 'infographic'];
+const FULL = ['charts-basic-ready', 'charts2-ready', 'deposit-ready', 'trains-ready', 'trip-ready', 'births-ready', 'users-part', 'trend-ready', 'climate-ready', 'pivot-dates', 'box-ready', 'fence-ready', 'infographic', 'canva-chart', 'scheme-trains'];
 const BLOCKS = ['u9-p24_30', 'u9-p25_31'];
 
 export default function handoutPrint() {

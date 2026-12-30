@@ -6,7 +6,7 @@
 
 Назви файлів — англійські слова, не транслітерація. Перейменування на Диску посилання не змінює.
 
-Кожне посилання одразу завантажує файл.
+Посилання на файл одразу його завантажує. Посилання на заготовку Google Таблиці відкриває сторінку «Копіювати документ» з кнопкою **Зробити копію**: учень отримує власну копію, а заготовка не змінюється.
 
 Курсу Pygame Zero тут немає: він давній і має власні посилання TinyURL, їх не змінювати.
 
@@ -33,19 +33,19 @@
 
 | Файл | Коротке посилання | На Диску |
 |---|---|---|
-| `canteen-sales.csv` | https://lnk.ua/GGpUhaeWS | [відкрити](https://drive.google.com/uc?export=download&id=18EqyMproWsKSLjx5Q6rgc1pcYqa0fzKG) |
-| `co2-solar.csv` | https://lnk.ua/audd64s39 | [відкрити](https://drive.google.com/uc?export=download&id=19eFetBygF5QtqKwO8GvPq_uA_VMMOywx) |
-| `charts-basic.csv` | https://lnk.ua/RXgZCaQST | [відкрити](https://drive.google.com/uc?export=download&id=1uGcAdrrJlgFhkSihc8q0IZC0nUXi7U_7) |
-| `charts-2.csv` | https://lnk.ua/gvkvhrToD | [відкрити](https://drive.google.com/uc?export=download&id=1_FV1ExicSYnY3BlUix20wVLyARQEA4yR) |
-| `electricity.csv` | https://lnk.ua/b8KPdxd5w | [відкрити](https://drive.google.com/uc?export=download&id=1R-Ah9reuB-x1bilPGovCxCYJ0nY3Wqw7) |
-| `climate.csv` | https://lnk.ua/V2wwqUqu5 | [відкрити](https://drive.google.com/uc?export=download&id=1COHbYoE0js0N17JBTHoUW8z61MTWDZJr) |
-| `misleading-charts.csv` | https://lnk.ua/r9HrqxMqM | [відкрити](https://drive.google.com/uc?export=download&id=1BvEXdEgY_FrV1thG5jFpF2GYbSkZy2dx) |
-| `population.csv` | https://lnk.ua/6vqMkMc5p | [відкрити](https://drive.google.com/uc?export=download&id=1KQ3aVjieV4Lw57EDu2q2q_ANZoPOOb7Z) |
+| `canteen-sales` (Google Таблиця) | https://lnk.ua/yY2SBVkWq | [відкрити](https://docs.google.com/spreadsheets/d/1GWJuJlh1IE98lEa1vJefe--4ZKS5SzSHRrx8XXZQp9E/edit) |
+| `co2-solar` (Google Таблиця) | https://lnk.ua/2tcNBxojB | [відкрити](https://docs.google.com/spreadsheets/d/18kOXHr1TnY20ggjCxe3taqZ1bsI1jDiREu9pyXIC560/edit) |
+| `charts-basic` (Google Таблиця) | https://lnk.ua/6na23HfiL | [відкрити](https://docs.google.com/spreadsheets/d/1DyofnBTeyo1rUqVxcEQTd_yyMBm2m_uzOyA1jajvkfc/edit) |
+| `charts-2` (Google Таблиця) | https://lnk.ua/GMLomhUkg | [відкрити](https://docs.google.com/spreadsheets/d/1MZi-HumqyYJ2MDCGPtm6__xa8Vj-3qI96Dn5nlTpy48/edit) |
+| `electricity` (Google Таблиця) | https://lnk.ua/3foPpanfL | [відкрити](https://docs.google.com/spreadsheets/d/1OZkg_fn7sCwrZY8TfTkb1oZlOyNMDL4Op5bdJayBsYM/edit) |
+| `climate` (Google Таблиця) | https://lnk.ua/XeEuxRfTy | [відкрити](https://docs.google.com/spreadsheets/d/1Xp7ke3GxMa55NZ081QqZ73mcHF11iXrARBDdpo_pSlg/edit) |
+| `misleading-charts` (Google Таблиця) | https://lnk.ua/jSnjZKnJr | [відкрити](https://docs.google.com/spreadsheets/d/1yQqn1uOkMj9RPLihoxg4AX3nC5zq2_ji06coteif6H8/edit) |
+| `population` (Google Таблиця) | https://lnk.ua/445z9NjhP | [відкрити](https://docs.google.com/spreadsheets/d/19C8gQCPeHhGpCG5GDuh8J_x1NHK5tVfj9HUL1Z6HIYA/edit) |
 | `regions.csv` | https://lnk.ua/wzysXzN7U | [відкрити](https://drive.google.com/uc?export=download&id=19LkrSHQlMtQwVn6I6SUPZFQbWiK2bI77) |
-| `weather.csv` | https://lnk.ua/gTNhXN7Rs | [відкрити](https://drive.google.com/uc?export=download&id=1R47St1J_elAHEG2MBvfgnYc1RArUY9Pp) |
-| `births.csv` | https://lnk.ua/QY3raBQFH | [відкрити](https://drive.google.com/uc?export=download&id=1yS3gSqhr4qdY85dYYQciLAOecyRvqyX9) |
-| `shoes-commute.csv` | https://lnk.ua/FzqKdWjTJ | [відкрити](https://drive.google.com/uc?export=download&id=1VuV6ASN154yy3OSiA7rieP7PjfiTxxLf) |
-| `salaries.csv` | https://lnk.ua/smFJqYwcY | [відкрити](https://drive.google.com/uc?export=download&id=1v2Vql80GdADHF0XVTFNg6D2tBF9O8_DV) |
+| `weather` (Google Таблиця) | https://lnk.ua/W45VVZbC7 | [відкрити](https://docs.google.com/spreadsheets/d/1kW4uABo_kxGeGK8MNUh4H4vnQBEYeUe2-0eKuoz-C6o/edit) |
+| `births` (Google Таблиця) | https://lnk.ua/DCGJYCBvP | [відкрити](https://docs.google.com/spreadsheets/d/15adIEmOMs1CPAmJscYBKyN9XW4cprPo3bwIGDSFlY3k/edit) |
+| `shoes-commute` (Google Таблиця) | https://lnk.ua/ofTNhwk2t | [відкрити](https://docs.google.com/spreadsheets/d/1ZrkEVWxUjpDDbw8HCsUhchucVxOcqoukUP3qx9YBVuU/edit) |
+| `salaries` (Google Таблиця) | https://lnk.ua/VqWrsQzVK | [відкрити](https://docs.google.com/spreadsheets/d/1jVag0dTNQQEVWGuDWLFWBw4n2eNsvqU88DSsRIVZl6s/edit) |
 
 ## Аудіо й відео, 10 клас
 
