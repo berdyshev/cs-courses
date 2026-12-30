@@ -16,5 +16,10 @@ const { title = 'Матеріали з інформатики', pageTitle } = As
 </head>
 <body class="bg-gray-50 text-gray-900 min-h-screen">
   <slot />
+  <script is:inline>
+    // шрифти друку завантажуються наперед, щоб перший друк не був у запасному шрифті
+    ['400 10pt "PT Sans"', '700 10pt "PT Sans"', 'italic 400 10pt "PT Sans"', '400 10pt "PT Mono"']
+      .forEach(f => document.fonts && document.fonts.load(f, 'Аa'));
+  </script>
 </body>
 </html>
