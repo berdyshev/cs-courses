@@ -22,7 +22,7 @@ title: "Завдання. Звук у відео"
 2. Знайди мелодію `Morning`. Відкрий її сторінку, прослухай і натисни **Download** (завантажити). Реєструватися не треба.
 3. Скопіюй текст ліцензії під написом **Attribution Code** і збережи його в документ Word у папці класу.
 4. Відкрий `openreel-3pq.pages.dev` ⇒ **Start Fresh** (якщо запитає) ⇒ **Horizontal**. Відкрий свій проєкт: **Backup** ⇒ **Choose backup to open** ⇒ **Open this project**.
-5. Натисни **Import**. Вибери мелодію і свій `my-voice.wav` або навчальний `voice.wav`: [**`lnk.ua/rcYyUzwEs`**](https://lnk.ua/rcYyUzwEs).
+5. Натисни **Import**. Вибери мелодію і свій `my-voice.wav` або навчальний `voice.wav`: [**`lnk.ua/u3gSAnGSM`**](https://lnk.ua/u3gSAnGSM).
 6. Натисни **Go to start** (|◁). На файлі з голосом натисни **…** ⇒ **Add to timeline**.
    Має вийти: зелена смуга на доріжці **A1 Dialogue** (мова).
 7. Знову **Go to start**. Додай на шкалу мелодію. Якщо вона стала не на ту доріжку, перетягни її на **A2 Music** (музика).

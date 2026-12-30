@@ -57,7 +57,7 @@
 
 | Файл | Коротке посилання | На Диску |
 |---|---|---|
-| `one-day.zip` | https://lnk.ua/2QivGuRw9 | [відкрити](https://drive.google.com/uc?export=download&id=1mx04cA_eHFd3Jyqn7xPe4etMgYyAvUAF) |
-| `voice.wav` | https://lnk.ua/rcYyUzwEs | [відкрити](https://drive.google.com/uc?export=download&id=1rgquSToAtN0ISi4e8zxODo04xF1Jbnwh) |
-| `voice-raw.wav` | https://lnk.ua/wsoZLG8KF | [відкрити](https://drive.google.com/uc?export=download&id=1uwz8qrwF_AGm8MJ7rXT9jBmoJdRLXkkI) |
+| `one-day.zip` | https://lnk.ua/nAHZdCrei | [відкрити](https://drive.google.com/uc?export=download&id=10eEaNgz4vFH1vtX2RW-IV2xTO9A_ynmr) |
+| `voice.wav` | https://lnk.ua/u3gSAnGSM | [відкрити](https://drive.google.com/uc?export=download&id=1gKK3iyvoqEJCOko_qJ8Scod6XP1y6SZK) |
+| `voice-raw.wav` | https://lnk.ua/Yk6aqVdT2 | [відкрити](https://drive.google.com/uc?export=download&id=1_j0Vz7ujaiYDymBfKRQ5gvDtkAZgmS52) |
 | `sample.srt` | https://lnk.ua/6FcPc6Fr8 | [відкрити](https://drive.google.com/uc?export=download&id=1qFCdZ_oTSulXFJJOZao8OzOXq3EjHHj_) |
