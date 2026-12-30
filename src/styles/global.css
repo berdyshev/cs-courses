@@ -160,5 +160,8 @@
 /* теорія 8 і 10: порівняння «до» і «після» */
 .prose.theory figure.img img[src*="/points-"] { max-width: 90%; }
 .prose.theory figure.img img[src*="/live-codeblocks.png"] { max-width: 80%; }
+.prose.theory figure.img img[src*="/simlab-connector.png"] { max-width: 42%; }
+.prose.theory figure.img img[src*="/simlab-interface.png"] { max-width: 74%; }
+.prose.theory figure.img img[src*="/simlab-connectors.png"], .prose.theory figure.img img[src*="/scheme-axis.png"] { max-width: 72%; }
 .prose.theory figure.img img[src*="/code-stairs.png"] { max-width: 52%; }
 .prose.theory figure.img img[src*="/ready-stairs.png"] { max-width: 84%; }
