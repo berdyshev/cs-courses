@@ -160,6 +160,9 @@
   .prose.theory figure.img img[src*="/img/databases/"] { max-height: 88mm; }
 }
 
+/* «Аналіз даних»: вузькі вікна й меню Google не на всю висоту */
+@media print { .prose.theory figure.img img[src*="/slides-import"], .prose.theory figure.img img[src*="/slides-insert"] { max-height: 74mm; } }
+
 /* теорія 8: контур і стрічка листка */
 .prose.theory figure.img img[src*="/live-leaf-"], .prose.theory figure.img img[src*="/ready-leaf.png"] { max-width: 70%; }
 
