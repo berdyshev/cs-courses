@@ -6,17 +6,9 @@
 
 Назви файлів — англійські слова, не транслітерація. Перейменування на Диску посилання не змінює.
 
-Посилання на файли .py відкривають перегляд (код копіюють), решта одразу завантажує файл.
+Кожне посилання одразу завантажує файл.
 
-## Pygame Zero
-
-Уся папка: <https://lnk.ua/E4zwRoEmH> ([на Диску](https://drive.google.com/drive/folders/1wIVjkOxRY5TUCtfoB1t_l-R43XEWM64J))
-
-| Файл | Коротке посилання | На Диску |
-|---|---|---|
-| `lesson4-starter.py` | https://lnk.ua/Fm5VYq5bq | [відкрити](https://drive.google.com/file/d/1p4L6pFnCRBaDiByb7gtJDuPxig3iHypX/view) |
-| `lesson5-starter.py` | https://lnk.ua/MHhRKc4qe | [відкрити](https://drive.google.com/file/d/1p1YzT4HxBi8kK7LiW1k7CaaQIO2raFrN/view) |
-| `lesson6-starter.pgz` | https://lnk.ua/m6ynPf942 | [відкрити](https://drive.google.com/uc?export=download&id=12il_IkDDhDJfHgEVDyK8sXB_nXUz_gX8) |
+Курсу Pygame Zero тут немає: він давній і має власні посилання TinyURL, їх не змінювати.
 
 ## Бази даних, 11 клас
 

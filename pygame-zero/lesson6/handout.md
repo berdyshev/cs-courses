@@ -63,8 +63,8 @@ def on_key_down(key):
 
 **Крок 1. Стартова програма.**
 
-1. Відскануй QR-код або перейди за посиланням — завантажиться файл `lesson6-starter.pgz`:
-   > [**`lnk.ua/m6ynPf942`**](https://lnk.ua/m6ynPf942)
+1. Відскануй QR-код або перейди за посиланням — завантажиться файл `.pgz`:
+   > [https://tinyurl.com/pgz-lesson6](https://tinyurl.com/pgz-lesson6)
 2. Відкрий [https://ed-info.github.io/pgz/](https://ed-info.github.io/pgz/)
 3. Натисни **Відкрити проєкт** і обери завантажений файл
 
