@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { topicOf } from '../../lib/topic';
 import { getCollection } from 'astro:content';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -23,7 +24,7 @@ const lessonEntries = entries
             class="flex items-center gap-3 p-4 bg-white rounded-lg border border-gray-200 hover:border-orange-400 hover:shadow-sm transition-all"
           >
             <span class="text-xs font-mono text-gray-400 w-6">{String(entry.data.lesson).padStart(2, '0')}</span>
-            <span class="text-gray-800 font-medium">{entry.data.title.replace(/^Завдання\.\s*/, '')}</span>
+            <span class="text-gray-800 font-medium">{topicOf(entry.data.title)}</span>
           </a>
         </li>
       ))}

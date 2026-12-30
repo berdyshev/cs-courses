@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { topicOf } from '../../lib/topic';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -17,7 +18,7 @@ const { Content } = await render(entry);
 
 const lessonEntries = allEntries.sort((a, b) => a.data.lesson - b.data.lesson);
 ---
-<Layout pageTitle={entry.data.title}>
+<Layout documentTitle={topicOf(entry.data.title)}>
   <div class="flex min-h-screen">
     <nav class="no-print w-64 bg-white border-r border-gray-200 flex-shrink-0 flex flex-col">
       <div class="p-4 border-b border-gray-200">
@@ -57,7 +58,7 @@ const lessonEntries = allEntries.sort((a, b) => a.data.lesson - b.data.lesson);
           </button>
         </div>
 
-        <h1 class="text-2xl font-bold text-gray-900 mb-4">{entry.data.title}</h1>
+        <h1 class="text-2xl font-bold text-gray-900 mb-4">{topicOf(entry.data.title)}</h1>
 
         <div class="flex flex-wrap gap-3 mb-6 text-sm no-print">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-gray-100 text-gray-700 rounded-full">
