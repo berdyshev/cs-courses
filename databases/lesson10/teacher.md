@@ -34,4 +34,4 @@ title: "Урок 10. Підсумкові запити"
 
 ## Після розділу
 
-Тематичний тест до всього розділу (закритий документ із ключем на вашому Google Диску, папка «Бази даних»): https://docs.google.com/document/d/1iJz4r0LP67lKJjPS-27C2fM-go74lvVnfPMyDYvLVxI/edit
+Тематичний тест до всього розділу (закритий документ із ключем на вашому Google Диску, папка «Матеріали»): https://docs.google.com/document/d/1iJz4r0LP67lKJjPS-27C2fM-go74lvVnfPMyDYvLVxI/edit
