@@ -1,7 +1,7 @@
 ---
 lesson: 9
 type: teacher
-title: "Урок 9. Звіт «Видані книги»"
+title: "Урок 9. Звіти"
 ---
 
 ## Текст для Classroom
