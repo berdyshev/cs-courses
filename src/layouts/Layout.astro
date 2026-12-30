@@ -4,15 +4,16 @@ import '../styles/global.css';
 interface Props {
   title?: string;
   pageTitle?: string;
+  documentTitle?: string; // назва цілком, без назви сайту: вона стає назвою файлу PDF
 }
-const { title = 'Матеріали з інформатики', pageTitle } = Astro.props;
+const { title = 'Матеріали з інформатики', pageTitle, documentTitle } = Astro.props;
 ---
 <!DOCTYPE html>
 <html lang="uk">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{pageTitle ? `${pageTitle} — ${title}` : title}</title>
+  <title>{documentTitle ? documentTitle : pageTitle ? `${pageTitle} — ${title}` : title}</title>
 </head>
 <body class="bg-gray-50 text-gray-900 min-h-screen">
   <slot />
