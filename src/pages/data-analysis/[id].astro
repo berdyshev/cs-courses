@@ -1,0 +1,35 @@
+---
+import LessonPage from '../../components/LessonPage.astro';
+import { topicOf } from '../../lib/topic';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('dataAnalysis');
+  const ids = [...new Set(entries.map(e => e.data.lesson))].sort((a, b) => a - b);
+  return ids.map(id => ({ params: { id: String(id) } }));
+}
+
+const current = parseInt(Astro.params.id!, 10);
+const all = await getCollection('dataAnalysis');
+const handouts = all.filter(e => e.data.type === 'handout').sort((a, b) => a.data.lesson - b.data.lesson);
+
+// вкладки за порядком; без файлу вкладки немає; own — матеріал має власну назву, не лише тему
+const TABS: { id: string; label: string; own?: boolean }[] = [
+  { id: 'handout', label: 'Завдання' },
+  { id: 'handout2', label: 'Практична 2', own: true },
+  { id: 'theory', label: 'Конспект' },
+  { id: 'teacher', label: 'Для вчителя' },
+];
+const tabs = [];
+for (const t of TABS) {
+  const entry = all.find(e => e.data.lesson === current && e.data.type === t.id);
+  if (entry) tabs.push({ ...t, title: t.own ? entry.data.title : undefined, Content: (await render(entry)).Content });
+}
+---
+<LessonPage
+  course={{ slug: 'data-analysis', name: 'Аналіз та візуалізація даних', accent: 'violet' }}
+  lessons={handouts.map(e => ({ lesson: e.data.lesson, label: topicOf(e.data.title) }))}
+  current={current}
+  topic={handouts.find(e => e.data.lesson === current)?.data.title ?? `Урок ${current}`}
+  tabs={tabs}
+/>

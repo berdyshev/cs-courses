@@ -115,6 +115,7 @@
   .prose figure.img.half { width: 29%; }
   .prose figure.img.wide { width: 40%; }
   .prose figure.img.blocks { float: left; clear: left; width: 40%; margin: 2pt 14pt 6pt 0; }
+  .prose figure.img.full { float: none; clear: both; width: 74%; margin: 4pt auto 6pt; }
   .prose figure.img.crop .frame { display: block; overflow: hidden; }
   .prose figure.img.crop img { width: calc(100% / var(--keep)); height: auto; max-width: none; max-height: none; margin: 0; }
   .prose figcaption { font-size: 9pt; line-height: 1.3; color: #333; margin: 2pt 0 0; }
@@ -160,6 +161,9 @@
   .prose:not(.theory) figure.img img[src*="/img/databases/"] { max-height: 80mm; }
   .prose.theory figure.img img[src*="/img/databases/"] { max-height: 88mm; }
 }
+
+/* «Аналіз даних»: вузькі вікна й меню Google не на всю висоту */
+@media print { .prose.theory figure.img img[src*="/slides-import"], .prose.theory figure.img img[src*="/slides-insert"] { max-height: 64mm; } }
 
 /* теорія 8: контур і стрічка листка */
 .prose.theory figure.img img[src*="/live-leaf-"], .prose.theory figure.img img[src*="/ready-leaf.png"] { max-width: 70%; }
