@@ -156,6 +156,13 @@
 
 .prose img[src*="/shapes-tray.png"] { max-width: 62%; }
 
+/* курс «Бази даних»: знімки вікон dat-A на всю ширину, без обтікання (дрібний текст інтерфейсу) */
+@media print {
+  .prose figure.img:has(img[src*="/img/databases/"]) { float: none; clear: both; width: 100%; margin: 3pt 0 5pt; }
+  .prose:not(.theory) figure.img img[src*="/img/databases/"] { max-height: 80mm; }
+  .prose.theory figure.img img[src*="/img/databases/"] { max-height: 88mm; }
+}
+
 /* теорія 8: контур і стрічка листка */
 .prose.theory figure.img img[src*="/live-leaf-"], .prose.theory figure.img img[src*="/ready-leaf.png"] { max-width: 70%; }
 
