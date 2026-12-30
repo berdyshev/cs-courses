@@ -17,11 +17,8 @@
 | Файл | Коротке посилання | На Диску |
 |---|---|---|
 | `library.dta` | https://lnk.ua/WzcDGJmiH | [відкрити](https://drive.google.com/uc?export=download&id=197mufWUMXXPWVaUbGdBJvdDblLFcSRUX) |
-| `library-4.dta` (застарілий, в уроках не використовується) | https://lnk.ua/k8kThkQ94 | [відкрити](https://drive.google.com/uc?export=download&id=1u5CHEdiuiDGqE_IRZQ8DF35ruz5Wex2i) |
-| `library-5.dta` (застарілий, в уроках не використовується) | https://lnk.ua/VUKscAzVL | [відкрити](https://drive.google.com/uc?export=download&id=1wGmA4o2r3IH9EJQfGkfpMCNjg8eCXHPR) |
 | `library-9.dta` | https://lnk.ua/8pvitNmaw | [відкрити](https://drive.google.com/uc?export=download&id=1s89iIzZooN2qt6t8q8HY-k3kXDO0PJSQ) |
 | `clubs.dta` | https://lnk.ua/LyRXdhVAX | [відкрити](https://drive.google.com/uc?export=download&id=1pViJ4wIsOY3b4oEifNCUbbht29BXviNc) |
-| `clubs-4.dta` (застарілий, в уроках не використовується) | https://lnk.ua/eTVagFBcC | [відкрити](https://drive.google.com/uc?export=download&id=1dRh3uRimKEI1vILisqk-AbIVej8_Kkgr) |
 | `clubs-5.dta` | https://lnk.ua/HmbYmS2HS | [відкрити](https://drive.google.com/uc?export=download&id=1GKZF0EhQM6w0x0coYzeP7X8opPv8DhTA) |
 | `clubs-errors.dta` | https://lnk.ua/gM6NELV7c | [відкрити](https://drive.google.com/uc?export=download&id=1Gvxn4PfN337kkRPbFprIufPdHeyYkyES) |
 | `library-readers.dta` | https://lnk.ua/UVYXBGVhZ | [відкрити](https://drive.google.com/uc?export=download&id=1UzswiBQ_xzHDauK3-vRKa5LjonXmpkBi) |
