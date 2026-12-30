@@ -17,7 +17,7 @@ title: "Завдання. Середнє, медіана, мода"
 
 ![](../img/zarplaty-ready.png)
 
-1. Відкрий сторінку **berdyshev.github.io/cs-courses/data-analysis/2** і завантаж файл [zarplaty.csv](/cs-courses/data-analysis/files/zarplaty.csv).
+1. Завантаж файл **zarplaty.csv**: [**`lnk.ua/smFJqYwcY`**](https://lnk.ua/smFJqYwcY).
 2. Створи таблицю (`sheets.new`), назви її: прізвище та слово `Зарплати`. Імпортуй файл: **Файл ⇒ Імпортувати ⇒ Додати ⇒ Перегляд ⇒ Імпортувати дані**.
 3. Набери підписи: у клітинку **D1** — `Показник`, у **E1** — `Значення`, у **D2** — `Середнє`, у **D3** — `Медіана`, у **D4** — `Мода`.
 4. У клітинку **E2** набери `=AVERAGE(B2:B12)` і натисни **Enter**.
