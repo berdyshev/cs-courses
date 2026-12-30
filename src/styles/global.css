@@ -154,9 +154,9 @@
 
 /* курс «Бази даних»: знімки вікон dat-A на всю ширину, без обтікання (дрібний текст інтерфейсу) */
 @media print {
-  .prose p.img:has(img[src*="/img/databases/"]), .prose p.img:has(img[src*="/img/databases/"]) + p.cap { float: none; clear: both; width: 100%; margin: 3pt 0 5pt; }
-  .prose:not(.theory) p.img img[src*="/img/databases/"] { max-height: 80mm; }
-  .prose.theory p.img img[src*="/img/databases/"] { max-height: 88mm; }
+  .prose figure.img:has(img[src*="/img/databases/"]) { float: none; clear: both; width: 100%; margin: 3pt 0 5pt; }
+  .prose:not(.theory) figure.img img[src*="/img/databases/"] { max-height: 80mm; }
+  .prose.theory figure.img img[src*="/img/databases/"] { max-height: 88mm; }
 }
 
 /* теорія 8: контур і стрічка листка */
