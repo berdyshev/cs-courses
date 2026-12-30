@@ -11,7 +11,7 @@ title: "Урок 9. Інструмент Revolve Sketch"
 
 Спершу прочитайте прикріплений теоретичний матеріал і перегляньте відео: https://youtu.be/9GRQo2PsSos.
 
-Потім виконайте практичне завдання з прикріпленої роздруківки (PDF).
+Потім виконайте практичне завдання з прикріпленого документа PDF.
 
 Приклад готової роботи ви побачите на прикріпленому зображенні.
 
@@ -24,16 +24,12 @@ title: "Урок 9. Інструмент Revolve Sketch"
 
 ![чорний і білий пішаки](../img/ready-pawns.png)
 
-Здає учень: проєкт у Tinkercad (файлу проєкту в браузерній програмі немає). Припущення, не перевірене у вашому класі: проєкти з профілю, приєднаного до класу, видно вам на сторінці класу. Запасний варіант: файл **Export** ⇒ **Everything in the design** ⇒ **.STL** (у 3D-дизайні експорт лише у .OBJ, .STL, GLTF (.glb) і .SVG; експорту зображення немає).
+Здає учень: проєкт у Tinkercad (файлу проєкту в браузерній програмі немає): проєкти з профілю, приєднаного до класу, видно вам на сторінці класу. Запасний варіант: файл **Export** ⇒ **Everything in the design** ⇒ **.STL** (у 3D-дизайні експорт лише у .OBJ, .STL, GLTF (.glb) і .SVG; експорту зображення немає).
 
 ## Матеріали й джерела
 
 - Відео: 11 - Tinkercad урок 3D - Інструмент Revolve sketch. (9 хв): https://youtu.be/9GRQo2PsSos
-- Початкове завдання в Classroom: «Для тих, хто не був присутній на уроці, створити модель шахового пішака за доданою інструкцією.»
-- Файл: Google-документ «Revolve Sketch. Пішак»: https://docs.google.com/document/d/12FmaOKwuTAr0UMZC8_xAKkObsiwqu7nRNFAPlwLH8YE/edit
-- Файл: Зображення-зразок (чорний і білий пішак)
-- Кроки й малюнки: цей Google-документ. Автора слід уточнити.
-- Терміни: Revolve: all3dp.com/6/tinkercad-continues-to-evolve-adds-a-new-revolve-sketch-function; тіло обертання: lexique.netmath.ca/en/solid-of-revolution.
+- Google-документ «Revolve Sketch. Пішак»: https://docs.google.com/document/d/12FmaOKwuTAr0UMZC8_xAKkObsiwqu7nRNFAPlwLH8YE/edit
 
 ## Відповіді до запитань теорії
 
