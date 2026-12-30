@@ -26,7 +26,7 @@ title: "Урок 10. Моделювання програмою в Codeblocks"
 
 - Відео: Створення анімації GIF у 3Д редакторі Tinkercad «Змійка» (14 хв): https://youtu.be/XihD6b316lc. У відео тіло складають копіюванням блоків, у завданні — циклом зі змінною, тому всі кулі тіла одного кольору.
 - Кроки й малюнки: методична розробка «3D-Графіка в дії» (PDF «Практичні_TinkerCAD»), карта №9: https://drive.google.com/file/d/1SyFuXirtwWxg2gSGhJFyqdnml1vDbsJR/view
-- Тематичний тест до всієї теми (приватний файл у вашому Google Диску, папка Tinkercad): https://drive.google.com/file/d/1q3wkcsOY7Qxjz6UVKMT5rJsjeNA8Xesv/view
+- Тематичний тест до всієї теми (приватний документ у вашому Google Диску, папка Tinkercad): https://docs.google.com/document/d/1wXRfvXRAcgx68D_-bkPaFb4wkU05iXAc26goy1eeGpI/edit
 
 ## Відповіді до «Самостійно»
 
