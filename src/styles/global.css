@@ -117,7 +117,6 @@
   .prose figure.img.crop .frame { display: block; overflow: hidden; }
   .prose figure.img.crop img { width: calc(100% / var(--keep)); height: auto; max-width: none; max-height: none; margin: 0; }
   .prose figcaption { font-size: 9pt; line-height: 1.3; color: #333; margin: 2pt 0 0; }
-  .prose figure.img.full { float: none; clear: both; width: 74%; margin: 4pt auto 6pt; }
   /* знімки з іменем w-*: на всю ширину роздруківки (часова шкала, широкі вікна) */
   .prose figure.img:has(img[src*="/w-"]) { float: none; clear: both; width: 100%; margin: 4pt 0 6pt; }
   .prose figure.img img[src*="/w-"] { max-height: 58mm; }
