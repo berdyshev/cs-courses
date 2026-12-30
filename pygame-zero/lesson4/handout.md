@@ -76,7 +76,7 @@ y = random.randint(50, 360)   # ціле число від 50 до 360
 
 **Крок 1. Стартова програма.** Відскануй QR-код або відкрий посилання, скопіюй увесь код і встав його в онлайн-редактор [https://ed-info.github.io/pgz/](https://ed-info.github.io/pgz/).
 
-> [https://tinyurl.com/pgz-lesson4](https://tinyurl.com/pgz-lesson4)
+> [**`lnk.ua/Fm5VYq5bq`**](https://lnk.ua/Fm5VYq5bq)
 
 
 Натисни **▶️**, та перевір, що рибка керується стрілками і не виходить за межі.

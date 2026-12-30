@@ -74,7 +74,7 @@ def draw():
 
 **Крок 1. Стартова програма.** Відскануй QR-код або відкрий посилання, скопіюй увесь код і встав його в онлайн-редактор [https://ed-info.github.io/pgz/](https://ed-info.github.io/pgz/).
 
-> [https://tinyurl.com/pgz-lesson5](https://tinyurl.com/pgz-lesson5)
+> [**`lnk.ua/MHhRKc4qe`**](https://lnk.ua/MHhRKc4qe)
 
 Натисни **▶️** і перевір: рибка керується стрілками, ловить креветок, рахує очки.
 
