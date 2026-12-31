@@ -142,6 +142,10 @@
 .prose td img { height: 26px; width: auto; max-width: none; margin: 0; display: inline-block; vertical-align: middle; }
 @media print { .prose td img { height: 6.5mm; max-height: none; border: 0; margin: 0 auto; } }
 
+/* значки кнопок у кроках завдання */
+.prose img.ico { display: inline-block; height: 1.7em; width: auto; max-width: none; margin: 0 .1em; vertical-align: middle; border: 0; border-radius: 4px; }
+@media print { .prose img.ico { height: 5.2mm; max-height: none; margin: 0 .3mm; border: 0; } }
+
 /* власні схеми в теорії (малюнки scheme-*.png) вужчі за знімки екрана */
 .prose.theory figure.img img[src*="/scheme-"] { max-width: 52%; }
 @media print { .prose.theory figure.img img[src*="/scheme-"] { max-width: 52%; } }
@@ -178,3 +182,6 @@
 .prose.theory figure.img img[src*="/send-picture.png"] { max-width: 38%; }
 .prose.theory figure.img img[src*="/code-stairs.png"] { max-width: 52%; }
 .prose.theory figure.img img[src*="/ready-stairs.png"] { max-width: 84%; }
+
+/* Завдання Tinkercad на екрані: малюнок не вищий за пів екрана, щоб поруч було видно кроки */
+@media screen { .prose:not(.theory) figure.img img[src*="/img/tinkercad/"] { max-height: 22rem; width: auto; } }

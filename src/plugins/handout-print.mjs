@@ -15,18 +15,23 @@ const CROP = { 'live-codeblocks': 0.62, 'u9-p24_30': 0.43, 'u9-p25_31': 0.545 };
 const HALF = ['u8-editor', 'live-codeblocks'];
 const WIDE = ['live-editor'];
 // окремою смугою на аркуші, без обтікання: програми з блоків і кадри, де треба прочитати числа
-const BAND = ['code-cube', 'code-snowman', 'code-ring-toy', 'frames-cube'];
+const BAND = ['code-cube', 'code-snowman', 'code-ring-toy', 'frames-cube', 'cb-add'];
 const BLOCKS = ['u9-p24_30', 'u9-p25_31'];
+
+// значки кнопок і фігур (img/icons/) стоять у рядку тексту, а не окремим малюнком
+const isIcon = (n) => el(n, 'img') && String(n.properties?.src).includes('/icons/');
+const markIcons = (n) => { if (isIcon(n)) addClass(n, 'ico'); (n.children || []).forEach(markIcons); };
 
 export default function handoutPrint() {
   return (tree) => {
+    markIcons(tree);
     const out = [];
     for (const n of tree.children) {
       // абзац «текст + малюнок» → окремі абзаци
-      if (el(n, 'p') && n.children.some((c) => el(c, 'img')) && kids(n).length > 1) {
+      if (el(n, 'p') && n.children.some((c) => el(c, 'img') && !isIcon(c)) && kids(n).length > 1) {
         let cur = [];
         const flush = () => { if (cur.some((c) => !isWs(c))) out.push({ type: 'element', tagName: 'p', properties: {}, children: cur }); cur = []; };
-        for (const c of n.children) { if (el(c, 'img')) { flush(); cur.push(c); flush(); } else cur.push(c); }
+        for (const c of n.children) { if (el(c, 'img') && !isIcon(c)) { flush(); cur.push(c); flush(); } else cur.push(c); }
         flush();
       } else out.push(n);
     }
