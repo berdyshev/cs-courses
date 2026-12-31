@@ -94,7 +94,7 @@ const docTitle = (t: Tab) => `${topic} – ${t.label}`;
           <div id={`tab-${t.id}`} class:list={['tab-panel', { hidden: i !== 0 }]} role="tabpanel" aria-labelledby={`tab-${t.id}-btn`} data-doc-title={docTitle(t)}>
             <p class="sheet-title">{ownTitle(t) || topic}. {t.sheet ?? t.label}</p>
             {ownTitle(t) && <p class="no-print text-lg font-semibold text-gray-700 mb-4">{ownTitle(t)}</p>}
-            <div class:list={['prose max-w-none', { theory: t.id === 'theory' }]}>
+            <div class:list={['prose max-w-none', { theory: t.id.startsWith('theory') }]}>
               {t.Content ? <t.Content /> : <p>Матеріал відсутній</p>}
             </div>
           </div>

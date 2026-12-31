@@ -1,7 +1,8 @@
 ---
-lesson: 6
-type: theory
+lesson: 5
+type: theory2
 title: "Текст у 3D і тип групування Intersect"
+tab: "Конспект: текст"
 ---
 
 **Пригадайте**

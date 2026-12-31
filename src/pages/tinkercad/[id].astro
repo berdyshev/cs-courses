@@ -17,12 +17,19 @@ const handouts = all.filter(e => e.data.type === 'handout').sort((a, b) => a.dat
 const TABS = [
   { id: 'handout', label: 'Завдання' },
   { id: 'theory', label: 'Конспект' },
+  { id: 'practice2', label: 'Додатково', sheet: 'Додаткове завдання' },
+  { id: 'theory2', label: 'Додатково: конспект', sheet: 'Конспект' },
+  { id: 'practice3', label: 'Додатково', sheet: 'Додаткове завдання' },
+  { id: 'theory3', label: 'Додатково: конспект', sheet: 'Конспект' },
   { id: 'teacher', label: 'Для вчителя' },
 ];
 const tabs = [];
 for (const t of TABS) {
   const entry = all.find(e => e.data.lesson === current && e.data.type === t.id);
-  if (entry) tabs.push({ ...t, Content: (await render(entry)).Content });
+  if (!entry) continue;
+  // додаткові матеріали мають власні назву й напис на вкладці
+  const own = 'sheet' in t ? { label: entry.data.tab ?? t.label, title: entry.data.title } : {};
+  tabs.push({ ...t, ...own, Content: (await render(entry)).Content });
 }
 ---
 <LessonPage

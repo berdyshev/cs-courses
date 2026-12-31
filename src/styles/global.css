@@ -114,6 +114,8 @@
   .prose figure.img { float: right; clear: right; width: 30%; margin: 2pt 0 6pt 12pt; text-align: center; break-inside: avoid; }
   .prose figure.img.half { width: 29%; }
   .prose figure.img.wide { width: 40%; }
+  .prose figure.img.band { float: none; clear: both; width: 58%; margin: 4pt auto 6pt; }
+  .prose figure.img.band img { max-height: 72mm; width: auto; }
   .prose figure.img.blocks { float: left; clear: left; width: 40%; margin: 2pt 14pt 6pt 0; }
   .prose figure.img.crop .frame { display: block; overflow: hidden; }
   .prose figure.img.crop img { width: calc(100% / var(--keep)); height: auto; max-width: none; max-height: none; margin: 0; }
@@ -139,6 +141,10 @@
 /* значки інтерфейсу в таблицях (Tinkercad): маленькі, у рядок з текстом */
 .prose td img { height: 26px; width: auto; max-width: none; margin: 0; display: inline-block; vertical-align: middle; }
 @media print { .prose td img { height: 6.5mm; max-height: none; border: 0; margin: 0 auto; } }
+
+/* значки кнопок у кроках завдання */
+.prose img.ico { display: inline-block; height: 1.7em; width: auto; max-width: none; margin: 0 .1em; vertical-align: middle; border: 0; border-radius: 4px; }
+@media print { .prose img.ico { height: 5.2mm; max-height: none; margin: 0 .3mm; border: 0; } }
 
 /* власні схеми в теорії (малюнки scheme-*.png) вужчі за знімки екрана */
 .prose.theory figure.img img[src*="/scheme-"] { max-width: 52%; }
@@ -166,6 +172,16 @@
 
 /* теорія 8 і 10: порівняння «до» і «після» */
 .prose.theory figure.img img[src*="/points-"] { max-width: 90%; }
-.prose.theory figure.img img[src*="/live-codeblocks.png"] { max-width: 80%; }
+.prose.theory figure.img img[src*="/live-codeblocks.png"] { max-width: 62%; }
+.prose.theory figure.img img[src*="/simlab-connector.png"] { max-width: 42%; }
+.prose.theory figure.img img[src*="/simlab-interface.png"] { max-width: 74%; }
+.prose.theory figure.img img[src*="/simlab-connectors.png"], .prose.theory figure.img img[src*="/scheme-axis.png"] { max-width: 72%; }
+.prose.theory figure.img img[src*="/export-window.png"], .prose.theory figure.img img[src*="/code-cube.png"] { max-width: 40%; }
+.prose.theory figure.img img[src*="/house-hole-"], .prose.theory figure.img img[src*="/ready-house.png"] { max-width: 55%; }
+.prose.theory figure.img img[src*="/scheme-slicing.png"], .prose.theory figure.img img[src*="/frames-cube.png"] { max-width: 85%; }
+.prose.theory figure.img img[src*="/send-picture.png"] { max-width: 38%; }
 .prose.theory figure.img img[src*="/code-stairs.png"] { max-width: 52%; }
 .prose.theory figure.img img[src*="/ready-stairs.png"] { max-width: 84%; }
+
+/* Завдання Tinkercad на екрані: малюнок не вищий за пів екрана, щоб поруч було видно кроки */
+@media screen { .prose:not(.theory) figure.img img[src*="/img/tinkercad/"] { max-height: 22rem; width: auto; } }
